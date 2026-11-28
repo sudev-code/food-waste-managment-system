@@ -1,0 +1,7504 @@
+{
+  "swm_rules": {
+    "regulation": "Solid Waste Management (SWM) Rules, 2026 (MoEFCC, India)",
+    "notified_date": "2026-01-28",
+    "replaces": "Solid Waste Management Rules, 2016",
+    "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219676",
+    "cpcb_portal": "http://swmp.cpcb.gov.in/en",
+    "bulk_waste_generator_threshold_kg_day": 100,
+    "streams": [
+      {
+        "id": "wet",
+        "name": "Wet Waste",
+        "bin_color": "Green",
+        "hex": "#7C5CFF",
+        "bin_hex": "#22C55E",
+        "mandate": "Composting or biomethanation mandatory; landfilling prohibited.",
+        "examples": [
+          "Kitchen scraps",
+          "Fruit & vegetable peels",
+          "Cooked food",
+          "Garden leaves"
+        ]
+      },
+      {
+        "id": "dry",
+        "name": "Dry Waste (Recyclable)",
+        "bin_color": "Blue",
+        "hex": "#4C8DFF",
+        "bin_hex": "#3B82F6",
+        "mandate": "Channelled to authorised recyclers or Material Recovery Facilities (MRFs).",
+        "examples": [
+          "Clean plastic bottles",
+          "Cardboard",
+          "Paper",
+          "Glass jars",
+          "Metal cans"
+        ]
+      },
+      {
+        "id": "sanitary",
+        "name": "Sanitary Waste",
+        "bin_color": "Red",
+        "hex": "#A1A1AA",
+        "bin_hex": "#EF4444",
+        "mandate": "Wrap securely in paper/pouch separately; never mix loose with dry waste.",
+        "examples": [
+          "Diapers",
+          "Sanitary napkins",
+          "Bandages",
+          "Used tissues"
+        ]
+      },
+      {
+        "id": "hazardous",
+        "name": "Special Care / Domestic Hazardous",
+        "bin_color": "Black",
+        "hex": "#EF4444",
+        "bin_hex": "#27272A",
+        "mandate": "Segregate in dedicated container for authorised hazardous/e-waste collection.",
+        "examples": [
+          "Dead batteries",
+          "CFL/LED bulbs",
+          "Expired medicines",
+          "Small e-waste cables"
+        ]
+      }
+    ],
+    "dataset_class_mapping": [
+      {
+        "dataset": "TrashNet",
+        "source_class": "cardboard",
+        "swm_stream": "dry",
+        "bin": "Blue Bin"
+      },
+      {
+        "dataset": "TrashNet",
+        "source_class": "glass",
+        "swm_stream": "dry",
+        "bin": "Blue Bin"
+      },
+      {
+        "dataset": "TrashNet",
+        "source_class": "metal",
+        "swm_stream": "dry",
+        "bin": "Blue Bin"
+      },
+      {
+        "dataset": "TrashNet",
+        "source_class": "paper",
+        "swm_stream": "dry",
+        "bin": "Blue Bin"
+      },
+      {
+        "dataset": "TrashNet",
+        "source_class": "plastic",
+        "swm_stream": "dry",
+        "bin": "Blue Bin"
+      },
+      {
+        "dataset": "TrashNet",
+        "source_class": "trash",
+        "swm_stream": "sanitary",
+        "bin": "Red / Residual"
+      },
+      {
+        "dataset": "TACO",
+        "source_class": "Food waste",
+        "swm_stream": "wet",
+        "bin": "Green Bin"
+      },
+      {
+        "dataset": "TACO",
+        "source_class": "Plastic bottle / Can / Carton",
+        "swm_stream": "dry",
+        "bin": "Blue Bin"
+      },
+      {
+        "dataset": "TACO",
+        "source_class": "Battery / Blister pack",
+        "swm_stream": "hazardous",
+        "bin": "Black Bin"
+      },
+      {
+        "dataset": "TACO",
+        "source_class": "Tissue / Diaper / Cigarette",
+        "swm_stream": "sanitary",
+        "bin": "Red Bin"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "table_or_source": "India SWM Rules, 2026",
+      "source": "MoEFCC / Press Information Bureau & CPCB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219676",
+      "license": "Public Government Notification (India)",
+      "kind": "Real (Official Regulation)",
+      "date": "2026-01-28"
+    },
+    {
+      "table_or_source": "Delhi MSW Baseline Statistics",
+      "source": "Economic Survey of Delhi 2025-26 & DPCC (~11,862 TPD, 7,641 TPD capacity)",
+      "url": "https://dailypioneer.com/delhi/delhi-faces-4200-tonne-daily-waste-processing-gap",
+      "license": "Public Municipal Report",
+      "kind": "Real (Municipal Baseline)",
+      "date": "2026-03-24"
+    },
+    {
+      "table_or_source": "TrashNet Image Dataset",
+      "source": "Gary Thung & Mindy Yang (2,527 images, 6 classes)",
+      "url": "https://github.com/garythung/trashnet",
+      "license": "MIT License",
+      "kind": "Real (Public Dataset)",
+      "date": "2017-01-01"
+    },
+    {
+      "table_or_source": "TACO Image Dataset",
+      "source": "Pedro Proen\u00e7a & Pedro Sim\u00f5es (1,500 images, 4,787 annotations)",
+      "url": "https://github.com/pedropro/TACO",
+      "license": "MIT License",
+      "kind": "Real (Public Dataset)",
+      "date": "2020-03-01"
+    },
+    {
+      "table_or_source": "bins, bin_readings, vehicles, trips, collections, complaints",
+      "source": "CleanLoop Seeded Physics-Inspired Telemetry Simulator (seed=42)",
+      "url": "internal://simulator/generate_data.py",
+      "license": "MIT (Project Simulator)",
+      "kind": "Simulated Data",
+      "date": "2026-11-28"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "F01",
+      "name": "Ghazipur Landfill",
+      "type": "Landfill",
+      "lat": 28.625,
+      "lng": 77.328,
+      "commissioned": 1984
+    },
+    {
+      "id": "F02",
+      "name": "Bhalswa Landfill",
+      "type": "Landfill",
+      "lat": 28.7375,
+      "lng": 77.1617,
+      "commissioned": 1994
+    },
+    {
+      "id": "F03",
+      "name": "Okhla WTE & Processing",
+      "type": "Processing / Landfill",
+      "lat": 28.5117,
+      "lng": 77.2846,
+      "commissioned": 1996
+    },
+    {
+      "id": "DEPOT",
+      "name": "Central MCD Fleet Depot",
+      "type": "Depot",
+      "lat": 28.6356,
+      "lng": 77.2244,
+      "commissioned": 2018
+    }
+  ],
+  "wards": [
+    {
+      "id": "W01",
+      "name": "Connaught Place",
+      "zone": "NDMC",
+      "type": "Commercial",
+      "pop_k": 145,
+      "avg_fill": 73.4,
+      "overflow_rate": 25.0,
+      "segregation_score": 92.9,
+      "recycling_rate": 38.9,
+      "delay_min": 33.0,
+      "complaints_per_10k": 9.8,
+      "cost_per_tonne_inr": 1643.0,
+      "route_efficiency": 85.9,
+      "waste_per_capita_kg": 0.52,
+      "radar": [
+        69.2,
+        92.9,
+        65.0,
+        60.4,
+        77.8,
+        65.7,
+        77.1,
+        85.9
+      ],
+      "months": [
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov"
+      ],
+      "monthly_tonnes": [
+        2279.0,
+        2435.0,
+        2441.0,
+        2298.0,
+        2196.0,
+        2040.0
+      ],
+      "monthly_seg": [
+        89.4,
+        91.2,
+        92.1,
+        90.5,
+        92.3,
+        94.6
+      ],
+      "composition": {
+        "wet": 47.4,
+        "dry": 26.0,
+        "recyclable": 16.4,
+        "sanitary": 7.2,
+        "hazardous": 3.0
+      },
+      "fill_rate_samples": [
+        4.91,
+        4.34,
+        4.56,
+        4.69,
+        3.9,
+        5.17,
+        7.67,
+        2.74,
+        4.95,
+        3.81,
+        5.21,
+        4.66,
+        5.41,
+        5.84,
+        4.81,
+        5.8,
+        2.15,
+        6.28,
+        5.0,
+        5.74,
+        3.33,
+        3.74,
+        4.76,
+        4.59
+      ],
+      "before_delay_min": 44.2,
+      "after_delay_min": 33.0,
+      "distance_km_day": 53.1,
+      "tonnes_day": 75.4
+    },
+    {
+      "id": "W02",
+      "name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "type": "Market",
+      "pop_k": 310,
+      "avg_fill": 83.1,
+      "overflow_rate": 66.7,
+      "segregation_score": 55.6,
+      "recycling_rate": 20.9,
+      "delay_min": 55.8,
+      "complaints_per_10k": 20.7,
+      "cost_per_tonne_inr": 2054.0,
+      "route_efficiency": 66.6,
+      "waste_per_capita_kg": 0.65,
+      "radar": [
+        51.0,
+        55.6,
+        15.0,
+        33.0,
+        41.8,
+        27.5,
+        49.7,
+        66.6
+      ],
+      "months": [
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov"
+      ],
+      "monthly_tonnes": [
+        5936.0,
+        6481.0,
+        6418.0,
+        6116.0,
+        5674.0,
+        5634.0
+      ],
+      "monthly_seg": [
+        51.9,
+        52.3,
+        53.2,
+        55.6,
+        55.8,
+        55.8
+      ],
+      "composition": {
+        "wet": 48.2,
+        "dry": 21.9,
+        "recyclable": 15.2,
+        "sanitary": 6.1,
+        "hazardous": 8.6
+      },
+      "fill_rate_samples": [
+        6.26,
+        5.61,
+        7.98,
+        4.32,
+        5.36,
+        7.36,
+        6.72,
+        4.74,
+        5.71,
+        5.47,
+        5.77,
+        4.74,
+        5.38,
+        3.79,
+        5.61,
+        5.94,
+        5.23,
+        3.78,
+        6.51,
+        5.85,
+        4.71,
+        5.18,
+        3.9,
+        4.4
+      ],
+      "before_delay_min": 74.8,
+      "after_delay_min": 55.8,
+      "distance_km_day": 73.8,
+      "tonnes_day": 201.5
+    },
+    {
+      "id": "W03",
+      "name": "Karol Bagh",
+      "zone": "MCD Central",
+      "type": "Market",
+      "pop_k": 275,
+      "avg_fill": 76.7,
+      "overflow_rate": 58.3,
+      "segregation_score": 62.8,
+      "recycling_rate": 26.4,
+      "delay_min": 50.1,
+      "complaints_per_10k": 16.5,
+      "cost_per_tonne_inr": 1999.0,
+      "route_efficiency": 72.6,
+      "waste_per_capita_kg": 0.61,
+      "radar": [
+        56.6,
+        62.8,
+        18.4,
+        39.9,
+        52.8,
+        42.2,
+        53.4,
+        72.6
+      ],
+      "months": [
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov"
+      ],
+      "monthly_tonnes": [
+        5008.0,
+        5301.0,
+        5336.0,
+        5065.0,
+        4672.0,
+        4665.0
+      ],
+      "monthly_seg": [
+        58.9,
+        62.2,
+        59.3,
+        61.9,
+        61.5,
+        62.9
+      ],
+      "composition": {
+        "wet": 48.5,
+        "dry": 21.0,
+        "recyclable": 15.4,
+        "sanitary": 9.0,
+        "hazardous": 6.1
+      },
+      "fill_rate_samples": [
+        4.49,
+        5.24,
+        6.04,
+        4.8,
+        4.36,
+        2.58,
+        5.64,
+        4.85,
+        3.9,
+        5.1,
+        4.36,
+        4.41,
+        5.6,
+        3.56,
+        6.07,
+        3.5,
+        4.27,
+        6.99,
+        6.15,
+        5.07,
+        3.98,
+        4.41,
+        5.04,
+        5.01
+      ],
+      "before_delay_min": 67.1,
+      "after_delay_min": 50.1,
+      "distance_km_day": 70.2,
+      "tonnes_day": 167.8
+    },
+    {
+      "id": "W04",
+      "name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "type": "Residential",
+      "pop_k": 340,
+      "avg_fill": 56.0,
+      "overflow_rate": 16.7,
+      "segregation_score": 66.5,
+      "recycling_rate": 28.8,
+      "delay_min": 37.0,
+      "complaints_per_10k": 8.2,
+      "cost_per_tonne_inr": 1918.0,
+      "route_efficiency": 77.4,
+      "waste_per_capita_kg": 0.39,
+      "radar": [
+        87.4,
+        66.5,
+        76.6,
+        55.6,
+        57.6,
+        71.3,
+        58.8,
+        77.4
+      ],
+      "months": [
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov"
+      ],
+      "monthly_tonnes": [
+        3941.0,
+        4251.0,
+        4250.0,
+        4089.0,
+        3760.0,
+        3614.0
+      ],
+      "monthly_seg": [
+        63.6,
+        63.1,
+        64.1,
+        65.7,
+        65.8,
+        67.8
+      ],
+      "composition": {
+        "wet": 46.5,
+        "dry": 23.7,
+        "recyclable": 14.5,
+        "sanitary": 7.0,
+        "hazardous": 8.3
+      },
+      "fill_rate_samples": [
+        4.54,
+        4.04,
+        5.18,
+        5.77,
+        2.3,
+        3.46,
+        2.15,
+        2.57,
+        2.72,
+        2.27,
+        2.28,
+        3.23,
+        2.11,
+        4.27,
+        2.42,
+        6.33,
+        2.91,
+        3.46,
+        2.02,
+        5.18,
+        4.56,
+        3.7,
+        1.97,
+        3.61
+      ],
+      "before_delay_min": 49.6,
+      "after_delay_min": 37.0,
+      "distance_km_day": 76.2,
+      "tonnes_day": 132.6
+    },
+    {
+      "id": "W05",
+      "name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "type": "Residential",
+      "pop_k": 295,
+      "avg_fill": 50.8,
+      "overflow_rate": 0.0,
+      "segregation_score": 76.2,
+      "recycling_rate": 35.1,
+      "delay_min": 36.8,
+      "complaints_per_10k": 3.0,
+      "cost_per_tonne_inr": 1708.0,
+      "route_efficiency": 86.7,
+      "waste_per_capita_kg": 0.41,
+      "radar": [
+        84.6,
+        76.2,
+        98.0,
+        55.8,
+        70.2,
+        89.5,
+        72.8,
+        86.7
+      ],
+      "months": [
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov"
+      ],
+      "monthly_tonnes": [
+        3678.0,
+        3801.0,
+        3906.0,
+        3715.0,
+        3334.0,
+        3350.0
+      ],
+      "monthly_seg": [
+        72.9,
+        73.2,
+        72.6,
+        74.8,
+        75.6,
+        76.6
+      ],
+      "composition": {
+        "wet": 46.3,
+        "dry": 24.4,
+        "recyclable": 15.8,
+        "sanitary": 7.9,
+        "hazardous": 5.6
+      },
+      "fill_rate_samples": [
+        2.85,
+        2.74,
+        3.26,
+        1.15,
+        3.67,
+        3.17,
+        3.21,
+        4.18,
+        1.12,
+        1.1,
+        3.46,
+        3.16,
+        3.35,
+        2.68,
+        3.87,
+        4.15,
+        3.68,
+        2.89,
+        0.95,
+        3.98,
+        4.45,
+        3.84,
+        2.24,
+        3.88
+      ],
+      "before_delay_min": 49.3,
+      "after_delay_min": 36.8,
+      "distance_km_day": 75.9,
+      "tonnes_day": 120.9
+    },
+    {
+      "id": "W06",
+      "name": "Saket",
+      "zone": "MCD South",
+      "type": "Mixed",
+      "pop_k": 220,
+      "avg_fill": 64.9,
+      "overflow_rate": 8.3,
+      "segregation_score": 80.8,
+      "recycling_rate": 33.8,
+      "delay_min": 36.3,
+      "complaints_per_10k": 10.9,
+      "cost_per_tonne_inr": 1785.0,
+      "route_efficiency": 83.1,
+      "waste_per_capita_kg": 0.47,
+      "radar": [
+        76.2,
+        80.8,
+        88.4,
+        56.4,
+        67.6,
+        61.9,
+        67.7,
+        83.1
+      ],
+      "months": [
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov"
+      ],
+      "monthly_tonnes": [
+        3128.0,
+        3315.0,
+        3338.0,
+        3125.0,
+        2981.0,
+        2824.0
+      ],
+      "monthly_seg": [
+        76.8,
+        78.1,
+        79.7,
+        78.4,
+        79.3,
+        79.5
+      ],
+      "composition": {
+        "wet": 47.2,
+        "dry": 23.6,
+        "recyclable": 15.6,
+        "sanitary": 8.0,
+        "hazardous": 5.6
+      },
+      "fill_rate_samples": [
+        3.21,
+        4.13,
+        3.57,
+        4.59,
+        4.39,
+        3.16,
+        3.71,
+        4.98,
+        4.3,
+        2.42,
+        4.58,
+        2.75,
+        5.37,
+        4.96,
+        4.19,
+        4.05,
+        3.67,
+        4.6,
+        3.5,
+        4.14,
+        4.8,
+        3.3,
+        3.24,
+        2.63
+      ],
+      "before_delay_min": 48.6,
+      "after_delay_min": 36.3,
+      "distance_km_day": 59.6,
+      "tonnes_day": 103.4
+    },
+    {
+      "id": "W07",
+      "name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "type": "Market",
+      "pop_k": 260,
+      "avg_fill": 81.0,
+      "overflow_rate": 50.0,
+      "segregation_score": 60.3,
+      "recycling_rate": 28.0,
+      "delay_min": 54.3,
+      "complaints_per_10k": 19.2,
+      "cost_per_tonne_inr": 1889.0,
+      "route_efficiency": 74.8,
+      "waste_per_capita_kg": 0.61,
+      "radar": [
+        56.6,
+        60.3,
+        30.0,
+        34.8,
+        56.0,
+        32.8,
+        60.7,
+        74.8
+      ],
+      "months": [
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov"
+      ],
+      "monthly_tonnes": [
+        4737.0,
+        5083.0,
+        5014.0,
+        4824.0,
+        4422.0,
+        4402.0
+      ],
+      "monthly_seg": [
+        55.4,
+        58.1,
+        59.3,
+        58.5,
+        59.0,
+        58.9
+      ],
+      "composition": {
+        "wet": 47.8,
+        "dry": 23.5,
+        "recyclable": 13.2,
+        "sanitary": 7.9,
+        "hazardous": 7.6
+      },
+      "fill_rate_samples": [
+        4.39,
+        3.73,
+        4.28,
+        5.98,
+        5.49,
+        4.72,
+        5.51,
+        3.64,
+        4.89,
+        5.01,
+        4.37,
+        5.32,
+        4.04,
+        5.4,
+        5.44,
+        1.8,
+        6.11,
+        1.66,
+        4.21,
+        5.94,
+        4.53,
+        3.32,
+        3.71,
+        5.94
+      ],
+      "before_delay_min": 72.8,
+      "after_delay_min": 54.3,
+      "distance_km_day": 62.6,
+      "tonnes_day": 158.6
+    },
+    {
+      "id": "W08",
+      "name": "Shahdara",
+      "zone": "MCD East",
+      "type": "Mixed",
+      "pop_k": 365,
+      "avg_fill": 83.9,
+      "overflow_rate": 75.0,
+      "segregation_score": 53.2,
+      "recycling_rate": 23.3,
+      "delay_min": 47.9,
+      "complaints_per_10k": 16.5,
+      "cost_per_tonne_inr": 1975.0,
+      "route_efficiency": 69.4,
+      "waste_per_capita_kg": 0.58,
+      "radar": [
+        60.8,
+        53.2,
+        15.0,
+        42.5,
+        46.6,
+        42.2,
+        55.0,
+        69.4
+      ],
+      "months": [
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov"
+      ],
+      "monthly_tonnes": [
+        6274.0,
+        6760.0,
+        6774.0,
+        6481.0,
+        5906.0,
+        5936.0
+      ],
+      "monthly_seg": [
+        49.7,
+        49.5,
+        50.7,
+        51.4,
+        51.8,
+        53.8
+      ],
+      "composition": {
+        "wet": 46.4,
+        "dry": 20.9,
+        "recyclable": 14.2,
+        "sanitary": 6.1,
+        "hazardous": 12.4
+      },
+      "fill_rate_samples": [
+        3.96,
+        3.8,
+        3.84,
+        6.85,
+        4.81,
+        5.01,
+        2.89,
+        4.07,
+        4.98,
+        3.68,
+        5.71,
+        3.49,
+        4.45,
+        4.14,
+        4.92,
+        4.08,
+        4.47,
+        4.5,
+        3.98,
+        5.26,
+        5.0,
+        4.66,
+        4.3,
+        5.59
+      ],
+      "before_delay_min": 64.2,
+      "after_delay_min": 47.9,
+      "distance_km_day": 82.4,
+      "tonnes_day": 211.7
+    }
+  ],
+  "bins": [
+    {
+      "id": "BIN-001",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.63335,
+      "lng": 77.19752,
+      "type": "sanitary",
+      "capacity_l": 660,
+      "installed_date": "2025-05-23",
+      "fill_pct": 76.7,
+      "fill_rate_hr": 4.26,
+      "gas_ppm": 31.7,
+      "temp_c": 27.0,
+      "hrs_since_collection": 19.9,
+      "dist_sensitive_m": 176,
+      "landmark": "Metro Plaza",
+      "battery_pct": 90,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 66.4,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-002",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.62055,
+      "lng": 77.21443,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-06-15",
+      "fill_pct": 61.3,
+      "fill_rate_hr": 5.95,
+      "gas_ppm": 44.3,
+      "temp_c": 30.5,
+      "hrs_since_collection": 9.5,
+      "dist_sensitive_m": 142,
+      "landmark": "Govt School",
+      "battery_pct": 85,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 58.7,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-003",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.63474,
+      "lng": 77.2357,
+      "type": "hazardous",
+      "capacity_l": 360,
+      "installed_date": "2025-08-19",
+      "fill_pct": 95.7,
+      "fill_rate_hr": 4.48,
+      "gas_ppm": 28.5,
+      "temp_c": 27.6,
+      "hrs_since_collection": 22.8,
+      "dist_sensitive_m": 97,
+      "landmark": "Govt School",
+      "battery_pct": 89,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.3,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-004",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.62268,
+      "lng": 77.21279,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-04-14",
+      "fill_pct": 87.1,
+      "fill_rate_hr": 4.68,
+      "gas_ppm": 59.5,
+      "temp_c": 34.8,
+      "hrs_since_collection": 15.4,
+      "dist_sensitive_m": 46,
+      "landmark": "Metro Plaza",
+      "battery_pct": 70,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.4,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-005",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.62697,
+      "lng": 77.22794,
+      "type": "dry",
+      "capacity_l": 360,
+      "installed_date": "2025-04-12",
+      "fill_pct": 77.3,
+      "fill_rate_hr": 5.25,
+      "gas_ppm": 37.6,
+      "temp_c": 30.5,
+      "hrs_since_collection": 14.0,
+      "dist_sensitive_m": 143,
+      "landmark": "Residential Block",
+      "battery_pct": 67,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 68.3,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-006",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.61753,
+      "lng": 77.19897,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-11-21",
+      "fill_pct": 77.3,
+      "fill_rate_hr": 5.3,
+      "gas_ppm": 50.3,
+      "temp_c": 33.6,
+      "hrs_since_collection": 13.1,
+      "dist_sensitive_m": 111,
+      "landmark": "Community Park",
+      "battery_pct": 69,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 68.3,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-007",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.63536,
+      "lng": 77.20437,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-05-25",
+      "fill_pct": 72.4,
+      "fill_rate_hr": 4.14,
+      "gas_ppm": 30.4,
+      "temp_c": 25.1,
+      "hrs_since_collection": 14.3,
+      "dist_sensitive_m": 94,
+      "landmark": "Wholesale Market",
+      "battery_pct": 52,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 49.5,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-008",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.62584,
+      "lng": 77.22559,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-09-13",
+      "fill_pct": 56.2,
+      "fill_rate_hr": 4.24,
+      "gas_ppm": 34.8,
+      "temp_c": 24.6,
+      "hrs_since_collection": 14.2,
+      "dist_sensitive_m": 67,
+      "landmark": "Residential Block",
+      "battery_pct": 80,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-009",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.63079,
+      "lng": 77.20365,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-03-16",
+      "fill_pct": 54.8,
+      "fill_rate_hr": 4.81,
+      "gas_ppm": 29.6,
+      "temp_c": 31.0,
+      "hrs_since_collection": 13.2,
+      "dist_sensitive_m": 125,
+      "landmark": "Community Park",
+      "battery_pct": 82,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.2,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-010",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.61981,
+      "lng": 77.20532,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-03-15",
+      "fill_pct": 54.9,
+      "fill_rate_hr": 4.95,
+      "gas_ppm": 49.4,
+      "temp_c": 35.1,
+      "hrs_since_collection": 17.5,
+      "dist_sensitive_m": 173,
+      "landmark": "Wholesale Market",
+      "battery_pct": 83,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 54.2,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-011",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.63294,
+      "lng": 77.20024,
+      "type": "dry",
+      "capacity_l": 360,
+      "installed_date": "2025-12-21",
+      "fill_pct": 77.2,
+      "fill_rate_hr": 4.43,
+      "gas_ppm": 23.6,
+      "temp_c": 25.3,
+      "hrs_since_collection": 16.4,
+      "dist_sensitive_m": 153,
+      "landmark": "District Hospital",
+      "battery_pct": 75,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 68.0,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-012",
+      "ward_id": "W01",
+      "ward_name": "Connaught Place",
+      "zone": "NDMC",
+      "ward_type": "Commercial",
+      "lat": 28.62451,
+      "lng": 77.19578,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-02-05",
+      "fill_pct": 90.2,
+      "fill_rate_hr": 3.61,
+      "gas_ppm": 66.0,
+      "temp_c": 34.5,
+      "hrs_since_collection": 24.6,
+      "dist_sensitive_m": 153,
+      "landmark": "Govt School",
+      "battery_pct": 75,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 81.7,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-013",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.6456,
+      "lng": 77.21559,
+      "type": "hazardous",
+      "capacity_l": 1100,
+      "installed_date": "2025-09-21",
+      "fill_pct": 85.9,
+      "fill_rate_hr": 5.79,
+      "gas_ppm": 43.9,
+      "temp_c": 29.5,
+      "hrs_since_collection": 13.9,
+      "dist_sensitive_m": 163,
+      "landmark": "Wholesale Market",
+      "battery_pct": 95,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 82.2,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-014",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.63713,
+      "lng": 77.21388,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-04-26",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 4.25,
+      "gas_ppm": 54.5,
+      "temp_c": 35.6,
+      "hrs_since_collection": 22.0,
+      "dist_sensitive_m": 52,
+      "landmark": "Govt School",
+      "battery_pct": 75,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.4,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-015",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.66608,
+      "lng": 77.23139,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-07-26",
+      "fill_pct": 65.0,
+      "fill_rate_hr": 4.51,
+      "gas_ppm": 27.0,
+      "temp_c": 30.4,
+      "hrs_since_collection": 11.5,
+      "dist_sensitive_m": 132,
+      "landmark": "Govt School",
+      "battery_pct": 76,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.7,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-016",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.647,
+      "lng": 77.24233,
+      "type": "dry",
+      "capacity_l": 1100,
+      "installed_date": "2025-05-05",
+      "fill_pct": 83.9,
+      "fill_rate_hr": 5.74,
+      "gas_ppm": 34.5,
+      "temp_c": 26.7,
+      "hrs_since_collection": 14.8,
+      "dist_sensitive_m": 168,
+      "landmark": "Metro Plaza",
+      "battery_pct": 80,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 81.5,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-017",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.64121,
+      "lng": 77.22685,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-12-12",
+      "fill_pct": 74.3,
+      "fill_rate_hr": 4.75,
+      "gas_ppm": 14.2,
+      "temp_c": 28.4,
+      "hrs_since_collection": 13.3,
+      "dist_sensitive_m": 41,
+      "landmark": "Govt School",
+      "battery_pct": 66,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 57.7,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-018",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.63126,
+      "lng": 77.2127,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-08-25",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 4.18,
+      "gas_ppm": 58.7,
+      "temp_c": 35.0,
+      "hrs_since_collection": 27.0,
+      "dist_sensitive_m": 151,
+      "landmark": "Residential Block",
+      "battery_pct": 58,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 81.0,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-019",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.65538,
+      "lng": 77.22579,
+      "type": "wet",
+      "capacity_l": 240,
+      "installed_date": "2025-09-24",
+      "fill_pct": 92.6,
+      "fill_rate_hr": 4.86,
+      "gas_ppm": 63.4,
+      "temp_c": 36.0,
+      "hrs_since_collection": 19.4,
+      "dist_sensitive_m": 33,
+      "landmark": "Community Park",
+      "battery_pct": 82,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.5,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-020",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.65408,
+      "lng": 77.22913,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-11-07",
+      "fill_pct": 67.0,
+      "fill_rate_hr": 6.78,
+      "gas_ppm": 50.3,
+      "temp_c": 32.9,
+      "hrs_since_collection": 6.0,
+      "dist_sensitive_m": 32,
+      "landmark": "Residential Block",
+      "battery_pct": 92,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 77.9,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-021",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.64541,
+      "lng": 77.23346,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-06-13",
+      "fill_pct": 91.1,
+      "fill_rate_hr": 7.09,
+      "gas_ppm": 13.9,
+      "temp_c": 28.7,
+      "hrs_since_collection": 13.2,
+      "dist_sensitive_m": 108,
+      "landmark": "Govt School",
+      "battery_pct": 81,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 92.4,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-022",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.6696,
+      "lng": 77.21189,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-06-14",
+      "fill_pct": 81.8,
+      "fill_rate_hr": 6.9,
+      "gas_ppm": 59.5,
+      "temp_c": 36.7,
+      "hrs_since_collection": 14.4,
+      "dist_sensitive_m": 131,
+      "landmark": "Metro Plaza",
+      "battery_pct": 83,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 90.2,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-023",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.65971,
+      "lng": 77.22674,
+      "type": "dry",
+      "capacity_l": 360,
+      "installed_date": "2025-09-04",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 5.26,
+      "gas_ppm": 44.8,
+      "temp_c": 31.0,
+      "hrs_since_collection": 22.4,
+      "dist_sensitive_m": 56,
+      "landmark": "Residential Block",
+      "battery_pct": 89,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 84.0,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-024",
+      "ward_id": "W02",
+      "ward_name": "Chandni Chowk",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.6449,
+      "lng": 77.24843,
+      "type": "sanitary",
+      "capacity_l": 660,
+      "installed_date": "2025-12-20",
+      "fill_pct": 65.0,
+      "fill_rate_hr": 4.73,
+      "gas_ppm": 32.2,
+      "temp_c": 30.9,
+      "hrs_since_collection": 15.1,
+      "dist_sensitive_m": 427,
+      "landmark": "Community Park",
+      "battery_pct": 34,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.7,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-025",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.65645,
+      "lng": 77.21029,
+      "type": "dry",
+      "capacity_l": 1100,
+      "installed_date": "2025-10-21",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 5.37,
+      "gas_ppm": 42.2,
+      "temp_c": 28.2,
+      "hrs_since_collection": 19.9,
+      "dist_sensitive_m": 43,
+      "landmark": "Metro Plaza",
+      "battery_pct": 95,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 84.3,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-026",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.6424,
+      "lng": 77.18913,
+      "type": "wet",
+      "capacity_l": 240,
+      "installed_date": "2025-04-18",
+      "fill_pct": 77.7,
+      "fill_rate_hr": 6.6,
+      "gas_ppm": 47.0,
+      "temp_c": 31.0,
+      "hrs_since_collection": 12.2,
+      "dist_sensitive_m": 556,
+      "landmark": "Residential Block",
+      "battery_pct": 91,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 81.0,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-027",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.66132,
+      "lng": 77.201,
+      "type": "wet",
+      "capacity_l": 1100,
+      "installed_date": "2025-04-12",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 4.46,
+      "gas_ppm": 62.5,
+      "temp_c": 37.0,
+      "hrs_since_collection": 18.2,
+      "dist_sensitive_m": 43,
+      "landmark": "Govt School",
+      "battery_pct": 53,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.3,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-028",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.65767,
+      "lng": 77.19422,
+      "type": "wet",
+      "capacity_l": 1100,
+      "installed_date": "2025-04-13",
+      "fill_pct": 88.8,
+      "fill_rate_hr": 5.74,
+      "gas_ppm": 59.1,
+      "temp_c": 35.2,
+      "hrs_since_collection": 16.0,
+      "dist_sensitive_m": 448,
+      "landmark": "Govt School",
+      "battery_pct": 85,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 77.5,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-029",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.65406,
+      "lng": 77.20075,
+      "type": "hazardous",
+      "capacity_l": 660,
+      "installed_date": "2025-12-26",
+      "fill_pct": 95.8,
+      "fill_rate_hr": 2.78,
+      "gas_ppm": 24.9,
+      "temp_c": 26.3,
+      "hrs_since_collection": 29.3,
+      "dist_sensitive_m": 25,
+      "landmark": "Govt School",
+      "battery_pct": 63,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 88.8,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-030",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.66388,
+      "lng": 77.20683,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-10-03",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 5.07,
+      "gas_ppm": 55.0,
+      "temp_c": 33.0,
+      "hrs_since_collection": 15.9,
+      "dist_sensitive_m": 103,
+      "landmark": "Community Park",
+      "battery_pct": 60,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.6,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-031",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.67083,
+      "lng": 77.17431,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-04-18",
+      "fill_pct": 45.3,
+      "fill_rate_hr": 5.99,
+      "gas_ppm": 33.5,
+      "temp_c": 29.0,
+      "hrs_since_collection": 5.2,
+      "dist_sensitive_m": 162,
+      "landmark": "Residential Block",
+      "battery_pct": 64,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 37.2,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-032",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.65588,
+      "lng": 77.20675,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-07-26",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 5.39,
+      "gas_ppm": 60.6,
+      "temp_c": 35.0,
+      "hrs_since_collection": 22.3,
+      "dist_sensitive_m": 125,
+      "landmark": "District Hospital",
+      "battery_pct": 100,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.3,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-033",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.66374,
+      "lng": 77.18075,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-02-16",
+      "fill_pct": 49.8,
+      "fill_rate_hr": 2.69,
+      "gas_ppm": 18.0,
+      "temp_c": 27.0,
+      "hrs_since_collection": 17.9,
+      "dist_sensitive_m": 88,
+      "landmark": "Wholesale Market",
+      "battery_pct": 100,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 36.0,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-034",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.64742,
+      "lng": 77.18749,
+      "type": "dry",
+      "capacity_l": 360,
+      "installed_date": "2025-07-23",
+      "fill_pct": 58.3,
+      "fill_rate_hr": 4.97,
+      "gas_ppm": 49.3,
+      "temp_c": 28.7,
+      "hrs_since_collection": 14.9,
+      "dist_sensitive_m": 634,
+      "landmark": "Metro Plaza",
+      "battery_pct": 77,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.7,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-035",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.65003,
+      "lng": 77.18155,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-01-21",
+      "fill_pct": 92.7,
+      "fill_rate_hr": 6.16,
+      "gas_ppm": 62.6,
+      "temp_c": 33.3,
+      "hrs_since_collection": 16.0,
+      "dist_sensitive_m": 42,
+      "landmark": "Residential Block",
+      "battery_pct": 70,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 88.3,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-036",
+      "ward_id": "W03",
+      "ward_name": "Karol Bagh",
+      "zone": "MCD Central",
+      "ward_type": "Market",
+      "lat": 28.63,
+      "lng": 77.17296,
+      "type": "wet",
+      "capacity_l": 240,
+      "installed_date": "2025-01-21",
+      "fill_pct": 23.7,
+      "fill_rate_hr": 4.37,
+      "gas_ppm": 48.0,
+      "temp_c": 29.3,
+      "hrs_since_collection": 4.2,
+      "dist_sensitive_m": 43,
+      "landmark": "Wholesale Market",
+      "battery_pct": 84,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 15.8,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-037",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.71709,
+      "lng": 77.12297,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-11-11",
+      "fill_pct": 71.6,
+      "fill_rate_hr": 5.18,
+      "gas_ppm": 42.4,
+      "temp_c": 30.4,
+      "hrs_since_collection": 16.8,
+      "dist_sensitive_m": 50,
+      "landmark": "District Hospital",
+      "battery_pct": 72,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-038",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.71745,
+      "lng": 77.1271,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-01-08",
+      "fill_pct": 63.1,
+      "fill_rate_hr": 1.66,
+      "gas_ppm": 34.5,
+      "temp_c": 27.3,
+      "hrs_since_collection": 40.5,
+      "dist_sensitive_m": 165,
+      "landmark": "District Hospital",
+      "battery_pct": 32,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 25.0,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-039",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.70691,
+      "lng": 77.12697,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-05-14",
+      "fill_pct": 35.4,
+      "fill_rate_hr": 4.16,
+      "gas_ppm": 29.7,
+      "temp_c": 28.4,
+      "hrs_since_collection": 9.7,
+      "dist_sensitive_m": 290,
+      "landmark": "Wholesale Market",
+      "battery_pct": 81,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 13.5,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-040",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.70771,
+      "lng": 77.11161,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-11-17",
+      "fill_pct": 53.2,
+      "fill_rate_hr": 3.75,
+      "gas_ppm": 42.3,
+      "temp_c": 29.1,
+      "hrs_since_collection": 16.2,
+      "dist_sensitive_m": 41,
+      "landmark": "Residential Block",
+      "battery_pct": 89,
+      "offline": true,
+      "is_simulated": true,
+      "fuzzy_score": 43.7,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-041",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.72203,
+      "lng": 77.12626,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-04-27",
+      "fill_pct": 58.1,
+      "fill_rate_hr": 1.78,
+      "gas_ppm": 39.2,
+      "temp_c": 30.9,
+      "hrs_since_collection": 32.1,
+      "dist_sensitive_m": 133,
+      "landmark": "Metro Plaza",
+      "battery_pct": 82,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.5,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-042",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.70421,
+      "lng": 77.13257,
+      "type": "dry",
+      "capacity_l": 360,
+      "installed_date": "2025-10-27",
+      "fill_pct": 85.1,
+      "fill_rate_hr": 2.04,
+      "gas_ppm": 35.3,
+      "temp_c": 32.9,
+      "hrs_since_collection": 38.1,
+      "dist_sensitive_m": 707,
+      "landmark": "Wholesale Market",
+      "battery_pct": 52,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.1,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-043",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.72494,
+      "lng": 77.1269,
+      "type": "hazardous",
+      "capacity_l": 360,
+      "installed_date": "2025-05-03",
+      "fill_pct": 42.6,
+      "fill_rate_hr": 2.68,
+      "gas_ppm": 30.0,
+      "temp_c": 29.4,
+      "hrs_since_collection": 16.9,
+      "dist_sensitive_m": 309,
+      "landmark": "Residential Block",
+      "battery_pct": 45,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 21.3,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-044",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.70034,
+      "lng": 77.12936,
+      "type": "sanitary",
+      "capacity_l": 660,
+      "installed_date": "2025-09-21",
+      "fill_pct": 42.9,
+      "fill_rate_hr": 4.98,
+      "gas_ppm": 22.2,
+      "temp_c": 27.9,
+      "hrs_since_collection": 9.2,
+      "dist_sensitive_m": 284,
+      "landmark": "Wholesale Market",
+      "battery_pct": 64,
+      "offline": true,
+      "is_simulated": true,
+      "fuzzy_score": 22.1,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-045",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.71147,
+      "lng": 77.14035,
+      "type": "wet",
+      "capacity_l": 1100,
+      "installed_date": "2025-09-10",
+      "fill_pct": 46.8,
+      "fill_rate_hr": 1.25,
+      "gas_ppm": 36.6,
+      "temp_c": 29.6,
+      "hrs_since_collection": 37.0,
+      "dist_sensitive_m": 157,
+      "landmark": "Wholesale Market",
+      "battery_pct": 55,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 32.6,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-046",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.72369,
+      "lng": 77.14863,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-09-10",
+      "fill_pct": 21.6,
+      "fill_rate_hr": 3.56,
+      "gas_ppm": 24.6,
+      "temp_c": 32.1,
+      "hrs_since_collection": 5.7,
+      "dist_sensitive_m": 114,
+      "landmark": "District Hospital",
+      "battery_pct": 100,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 13.4,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-047",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.71951,
+      "lng": 77.11357,
+      "type": "dry",
+      "capacity_l": 360,
+      "installed_date": "2025-04-15",
+      "fill_pct": 54.2,
+      "fill_rate_hr": 2.39,
+      "gas_ppm": 25.0,
+      "temp_c": 28.0,
+      "hrs_since_collection": 18.9,
+      "dist_sensitive_m": 173,
+      "landmark": "Residential Block",
+      "battery_pct": 46,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 45.5,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-048",
+      "ward_id": "W04",
+      "ward_name": "Rohini Sector 13",
+      "zone": "MCD North-West",
+      "ward_type": "Residential",
+      "lat": 28.72463,
+      "lng": 77.12727,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-09-16",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 3.85,
+      "gas_ppm": 64.8,
+      "temp_c": 33.9,
+      "hrs_since_collection": 27.0,
+      "dist_sensitive_m": 49,
+      "landmark": "Community Park",
+      "battery_pct": 87,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.8,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-049",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.57721,
+      "lng": 77.05225,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-07-02",
+      "fill_pct": 57.0,
+      "fill_rate_hr": 2.9,
+      "gas_ppm": 35.9,
+      "temp_c": 23.5,
+      "hrs_since_collection": 17.8,
+      "dist_sensitive_m": 918,
+      "landmark": "Residential Block",
+      "battery_pct": 61,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-050",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.57979,
+      "lng": 77.07136,
+      "type": "wet",
+      "capacity_l": 240,
+      "installed_date": "2025-06-12",
+      "fill_pct": 32.5,
+      "fill_rate_hr": 2.17,
+      "gas_ppm": 37.1,
+      "temp_c": 28.6,
+      "hrs_since_collection": 16.4,
+      "dist_sensitive_m": 34,
+      "landmark": "Residential Block",
+      "battery_pct": 75,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 13.7,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-051",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.58187,
+      "lng": 77.05547,
+      "type": "dry",
+      "capacity_l": 360,
+      "installed_date": "2025-09-09",
+      "fill_pct": 31.6,
+      "fill_rate_hr": 3.06,
+      "gas_ppm": 32.7,
+      "temp_c": 22.7,
+      "hrs_since_collection": 7.0,
+      "dist_sensitive_m": 145,
+      "landmark": "District Hospital",
+      "battery_pct": 59,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 13.4,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-052",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.56946,
+      "lng": 77.04457,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-12-03",
+      "fill_pct": 56.3,
+      "fill_rate_hr": 3.34,
+      "gas_ppm": 34.4,
+      "temp_c": 29.9,
+      "hrs_since_collection": 13.3,
+      "dist_sensitive_m": 46,
+      "landmark": "Metro Plaza",
+      "battery_pct": 35,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-053",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.57077,
+      "lng": 77.03568,
+      "type": "wet",
+      "capacity_l": 1100,
+      "installed_date": "2025-01-10",
+      "fill_pct": 44.0,
+      "fill_rate_hr": 2.19,
+      "gas_ppm": 37.9,
+      "temp_c": 29.4,
+      "hrs_since_collection": 17.8,
+      "dist_sensitive_m": 363,
+      "landmark": "Community Park",
+      "battery_pct": 100,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 24.7,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-054",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.59141,
+      "lng": 77.06568,
+      "type": "dry",
+      "capacity_l": 360,
+      "installed_date": "2025-10-09",
+      "fill_pct": 63.1,
+      "fill_rate_hr": 3.54,
+      "gas_ppm": 15.1,
+      "temp_c": 28.6,
+      "hrs_since_collection": 16.6,
+      "dist_sensitive_m": 74,
+      "landmark": "Community Park",
+      "battery_pct": 52,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-055",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.59695,
+      "lng": 77.06106,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-05-04",
+      "fill_pct": 58.6,
+      "fill_rate_hr": 3.23,
+      "gas_ppm": 18.1,
+      "temp_c": 28.1,
+      "hrs_since_collection": 18.0,
+      "dist_sensitive_m": 132,
+      "landmark": "Metro Plaza",
+      "battery_pct": 100,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-056",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.58249,
+      "lng": 77.05557,
+      "type": "dry",
+      "capacity_l": 360,
+      "installed_date": "2025-11-23",
+      "fill_pct": 60.8,
+      "fill_rate_hr": 3.6,
+      "gas_ppm": 14.6,
+      "temp_c": 28.1,
+      "hrs_since_collection": 19.1,
+      "dist_sensitive_m": 117,
+      "landmark": "District Hospital",
+      "battery_pct": 95,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-057",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.5727,
+      "lng": 77.045,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-06-12",
+      "fill_pct": 48.5,
+      "fill_rate_hr": 1.8,
+      "gas_ppm": 37.3,
+      "temp_c": 30.8,
+      "hrs_since_collection": 26.5,
+      "dist_sensitive_m": 646,
+      "landmark": "Residential Block",
+      "battery_pct": 65,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 34.1,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-058",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.58543,
+      "lng": 77.05318,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-02-03",
+      "fill_pct": 78.4,
+      "fill_rate_hr": 1.89,
+      "gas_ppm": 15.2,
+      "temp_c": 24.9,
+      "hrs_since_collection": 41.5,
+      "dist_sensitive_m": 374,
+      "landmark": "Community Park",
+      "battery_pct": 76,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 91.4,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-059",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.5526,
+      "lng": 77.06275,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-10-20",
+      "fill_pct": 34.0,
+      "fill_rate_hr": 2.81,
+      "gas_ppm": 35.5,
+      "temp_c": 31.4,
+      "hrs_since_collection": 11.4,
+      "dist_sensitive_m": 855,
+      "landmark": "Residential Block",
+      "battery_pct": 100,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 14.0,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-060",
+      "ward_id": "W05",
+      "ward_name": "Dwarka Sector 10",
+      "zone": "MCD South-West",
+      "ward_type": "Residential",
+      "lat": 28.58344,
+      "lng": 77.06239,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-11-09",
+      "fill_pct": 44.2,
+      "fill_rate_hr": 2.63,
+      "gas_ppm": 33.2,
+      "temp_c": 27.9,
+      "hrs_since_collection": 17.4,
+      "dist_sensitive_m": 118,
+      "landmark": "Community Park",
+      "battery_pct": 76,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 25.1,
+      "fuzzy_level": "Low"
+    },
+    {
+      "id": "BIN-061",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.50319,
+      "lng": 77.2146,
+      "type": "wet",
+      "capacity_l": 240,
+      "installed_date": "2025-01-14",
+      "fill_pct": 49.5,
+      "fill_rate_hr": 4.8,
+      "gas_ppm": 29.5,
+      "temp_c": 29.6,
+      "hrs_since_collection": 9.0,
+      "dist_sensitive_m": 866,
+      "landmark": "Govt School",
+      "battery_pct": 75,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 36.1,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-062",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.52519,
+      "lng": 77.1839,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-12-26",
+      "fill_pct": 62.1,
+      "fill_rate_hr": 4.14,
+      "gas_ppm": 53.5,
+      "temp_c": 29.1,
+      "hrs_since_collection": 12.4,
+      "dist_sensitive_m": 143,
+      "landmark": "District Hospital",
+      "battery_pct": 56,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 58.1,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-063",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.51976,
+      "lng": 77.17658,
+      "type": "sanitary",
+      "capacity_l": 660,
+      "installed_date": "2025-11-11",
+      "fill_pct": 63.4,
+      "fill_rate_hr": 3.55,
+      "gas_ppm": 37.8,
+      "temp_c": 27.0,
+      "hrs_since_collection": 16.0,
+      "dist_sensitive_m": 50,
+      "landmark": "Govt School",
+      "battery_pct": 84,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-064",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.52288,
+      "lng": 77.22566,
+      "type": "hazardous",
+      "capacity_l": 240,
+      "installed_date": "2025-10-04",
+      "fill_pct": 64.0,
+      "fill_rate_hr": 2.7,
+      "gas_ppm": 23.5,
+      "temp_c": 29.3,
+      "hrs_since_collection": 24.9,
+      "dist_sensitive_m": 320,
+      "landmark": "Residential Block",
+      "battery_pct": 64,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.7,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-065",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.5403,
+      "lng": 77.21295,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-05-04",
+      "fill_pct": 64.9,
+      "fill_rate_hr": 3.26,
+      "gas_ppm": 45.9,
+      "temp_c": 35.6,
+      "hrs_since_collection": 19.5,
+      "dist_sensitive_m": 170,
+      "landmark": "Wholesale Market",
+      "battery_pct": 83,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 49.4,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-066",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.52943,
+      "lng": 77.22058,
+      "type": "hazardous",
+      "capacity_l": 240,
+      "installed_date": "2025-02-27",
+      "fill_pct": 61.0,
+      "fill_rate_hr": 4.92,
+      "gas_ppm": 35.9,
+      "temp_c": 28.8,
+      "hrs_since_collection": 14.3,
+      "dist_sensitive_m": 57,
+      "landmark": "Wholesale Market",
+      "battery_pct": 84,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.7,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-067",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.52059,
+      "lng": 77.21063,
+      "type": "hazardous",
+      "capacity_l": 660,
+      "installed_date": "2025-01-21",
+      "fill_pct": 71.2,
+      "fill_rate_hr": 4.41,
+      "gas_ppm": 21.5,
+      "temp_c": 27.1,
+      "hrs_since_collection": 19.2,
+      "dist_sensitive_m": 578,
+      "landmark": "Metro Plaza",
+      "battery_pct": 67,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-068",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.54229,
+      "lng": 77.20817,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-10-05",
+      "fill_pct": 57.8,
+      "fill_rate_hr": 3.07,
+      "gas_ppm": 35.8,
+      "temp_c": 28.3,
+      "hrs_since_collection": 18.2,
+      "dist_sensitive_m": 178,
+      "landmark": "Residential Block",
+      "battery_pct": 74,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-069",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.5135,
+      "lng": 77.1941,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-04-25",
+      "fill_pct": 71.4,
+      "fill_rate_hr": 2.2,
+      "gas_ppm": 32.7,
+      "temp_c": 30.2,
+      "hrs_since_collection": 33.3,
+      "dist_sensitive_m": 98,
+      "landmark": "Community Park",
+      "battery_pct": 87,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.5,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-070",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.53115,
+      "lng": 77.20297,
+      "type": "dry",
+      "capacity_l": 360,
+      "installed_date": "2025-09-06",
+      "fill_pct": 87.6,
+      "fill_rate_hr": 3.77,
+      "gas_ppm": 36.6,
+      "temp_c": 30.7,
+      "hrs_since_collection": 23.5,
+      "dist_sensitive_m": 506,
+      "landmark": "Metro Plaza",
+      "battery_pct": 78,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 75.3,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-071",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.51648,
+      "lng": 77.20163,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-10-07",
+      "fill_pct": 55.5,
+      "fill_rate_hr": 4.72,
+      "gas_ppm": 31.0,
+      "temp_c": 25.6,
+      "hrs_since_collection": 14.9,
+      "dist_sensitive_m": 128,
+      "landmark": "Residential Block",
+      "battery_pct": 66,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-072",
+      "ward_id": "W06",
+      "ward_name": "Saket",
+      "zone": "MCD South",
+      "ward_type": "Mixed",
+      "lat": 28.52507,
+      "lng": 77.20331,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-09-02",
+      "fill_pct": 70.4,
+      "fill_rate_hr": 4.57,
+      "gas_ppm": 32.8,
+      "temp_c": 31.4,
+      "hrs_since_collection": 10.6,
+      "dist_sensitive_m": 166,
+      "landmark": "District Hospital",
+      "battery_pct": 76,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-073",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.58076,
+      "lng": 77.24573,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-06-18",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 4.25,
+      "gas_ppm": 41.9,
+      "temp_c": 30.8,
+      "hrs_since_collection": 20.7,
+      "dist_sensitive_m": 160,
+      "landmark": "Community Park",
+      "battery_pct": 93,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 80.4,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-074",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.55825,
+      "lng": 77.23685,
+      "type": "hazardous",
+      "capacity_l": 660,
+      "installed_date": "2025-05-09",
+      "fill_pct": 74.4,
+      "fill_rate_hr": 4.98,
+      "gas_ppm": 51.0,
+      "temp_c": 25.8,
+      "hrs_since_collection": 18.2,
+      "dist_sensitive_m": 771,
+      "landmark": "District Hospital",
+      "battery_pct": 78,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 54.5,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-075",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.57259,
+      "lng": 77.24146,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-02-11",
+      "fill_pct": 77.2,
+      "fill_rate_hr": 3.68,
+      "gas_ppm": 56.4,
+      "temp_c": 35.7,
+      "hrs_since_collection": 20.8,
+      "dist_sensitive_m": 367,
+      "landmark": "Wholesale Market",
+      "battery_pct": 72,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 61.7,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-076",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.55766,
+      "lng": 77.24602,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-12-20",
+      "fill_pct": 82.9,
+      "fill_rate_hr": 4.69,
+      "gas_ppm": 36.4,
+      "temp_c": 29.1,
+      "hrs_since_collection": 17.9,
+      "dist_sensitive_m": 936,
+      "landmark": "Community Park",
+      "battery_pct": 68,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 75.3,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-077",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.57489,
+      "lng": 77.23998,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-03-12",
+      "fill_pct": 65.8,
+      "fill_rate_hr": 6.21,
+      "gas_ppm": 42.5,
+      "temp_c": 29.5,
+      "hrs_since_collection": 12.7,
+      "dist_sensitive_m": 126,
+      "landmark": "District Hospital",
+      "battery_pct": 98,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 65.6,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-078",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.57342,
+      "lng": 77.23013,
+      "type": "sanitary",
+      "capacity_l": 660,
+      "installed_date": "2025-01-25",
+      "fill_pct": 94.3,
+      "fill_rate_hr": 6.5,
+      "gas_ppm": 32.8,
+      "temp_c": 26.9,
+      "hrs_since_collection": 14.0,
+      "dist_sensitive_m": 541,
+      "landmark": "Govt School",
+      "battery_pct": 77,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 82.4,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-079",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.56373,
+      "lng": 77.24752,
+      "type": "wet",
+      "capacity_l": 240,
+      "installed_date": "2025-04-23",
+      "fill_pct": 73.8,
+      "fill_rate_hr": 4.66,
+      "gas_ppm": 49.1,
+      "temp_c": 36.1,
+      "hrs_since_collection": 15.6,
+      "dist_sensitive_m": 92,
+      "landmark": "Metro Plaza",
+      "battery_pct": 71,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 57.4,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-080",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.56016,
+      "lng": 77.25988,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-07-26",
+      "fill_pct": 76.6,
+      "fill_rate_hr": 4.86,
+      "gas_ppm": 66.2,
+      "temp_c": 27.8,
+      "hrs_since_collection": 11.4,
+      "dist_sensitive_m": 141,
+      "landmark": "Govt School",
+      "battery_pct": 66,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 66.1,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-081",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.5729,
+      "lng": 77.23869,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-06-06",
+      "fill_pct": 83.5,
+      "fill_rate_hr": 4.24,
+      "gas_ppm": 61.1,
+      "temp_c": 33.4,
+      "hrs_since_collection": 19.7,
+      "dist_sensitive_m": 178,
+      "landmark": "Metro Plaza",
+      "battery_pct": 100,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 79.1,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-082",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.5637,
+      "lng": 77.24024,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-03-07",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 4.41,
+      "gas_ppm": 32.6,
+      "temp_c": 27.0,
+      "hrs_since_collection": 17.8,
+      "dist_sensitive_m": 153,
+      "landmark": "Community Park",
+      "battery_pct": 73,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 80.8,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-083",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.5501,
+      "lng": 77.23416,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-10-05",
+      "fill_pct": 94.5,
+      "fill_rate_hr": 3.98,
+      "gas_ppm": 65.6,
+      "temp_c": 34.0,
+      "hrs_since_collection": 20.7,
+      "dist_sensitive_m": 73,
+      "landmark": "Residential Block",
+      "battery_pct": 70,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.6,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-084",
+      "ward_id": "W07",
+      "ward_name": "Lajpat Nagar",
+      "zone": "MCD South-East",
+      "ward_type": "Market",
+      "lat": 28.58455,
+      "lng": 77.25539,
+      "type": "hazardous",
+      "capacity_l": 240,
+      "installed_date": "2025-11-03",
+      "fill_pct": 55.0,
+      "fill_rate_hr": 3.84,
+      "gas_ppm": 39.8,
+      "temp_c": 25.9,
+      "hrs_since_collection": 11.4,
+      "dist_sensitive_m": 115,
+      "landmark": "Govt School",
+      "battery_pct": 67,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-085",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.66594,
+      "lng": 77.28091,
+      "type": "wet",
+      "capacity_l": 240,
+      "installed_date": "2025-06-17",
+      "fill_pct": 93.4,
+      "fill_rate_hr": 4.21,
+      "gas_ppm": 58.5,
+      "temp_c": 32.5,
+      "hrs_since_collection": 16.4,
+      "dist_sensitive_m": 66,
+      "landmark": "Wholesale Market",
+      "battery_pct": 51,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.4,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-086",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.68767,
+      "lng": 77.28847,
+      "type": "sanitary",
+      "capacity_l": 660,
+      "installed_date": "2025-02-09",
+      "fill_pct": 86.5,
+      "fill_rate_hr": 5.55,
+      "gas_ppm": 29.0,
+      "temp_c": 30.3,
+      "hrs_since_collection": 16.8,
+      "dist_sensitive_m": 280,
+      "landmark": "Wholesale Market",
+      "battery_pct": 66,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 75.7,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-087",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.67405,
+      "lng": 77.29292,
+      "type": "dry",
+      "capacity_l": 240,
+      "installed_date": "2025-05-26",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 6.16,
+      "gas_ppm": 27.4,
+      "temp_c": 32.9,
+      "hrs_since_collection": 14.6,
+      "dist_sensitive_m": 54,
+      "landmark": "Community Park",
+      "battery_pct": 94,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 88.3,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-088",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.67121,
+      "lng": 77.27029,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-12-27",
+      "fill_pct": 62.8,
+      "fill_rate_hr": 4.06,
+      "gas_ppm": 35.5,
+      "temp_c": 28.3,
+      "hrs_since_collection": 19.3,
+      "dist_sensitive_m": 127,
+      "landmark": "Wholesale Market",
+      "battery_pct": 67,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.7,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-089",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.68185,
+      "lng": 77.28363,
+      "type": "dry",
+      "capacity_l": 360,
+      "installed_date": "2025-12-01",
+      "fill_pct": 88.9,
+      "fill_rate_hr": 5.4,
+      "gas_ppm": 46.3,
+      "temp_c": 32.2,
+      "hrs_since_collection": 15.6,
+      "dist_sensitive_m": 899,
+      "landmark": "Metro Plaza",
+      "battery_pct": 82,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 75.3,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-090",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.69092,
+      "lng": 77.29336,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-01-02",
+      "fill_pct": 91.7,
+      "fill_rate_hr": 4.82,
+      "gas_ppm": 61.3,
+      "temp_c": 31.0,
+      "hrs_since_collection": 19.0,
+      "dist_sensitive_m": 597,
+      "landmark": "District Hospital",
+      "battery_pct": 100,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 75.3,
+      "fuzzy_level": "High"
+    },
+    {
+      "id": "BIN-091",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.66827,
+      "lng": 77.28427,
+      "type": "dry",
+      "capacity_l": 660,
+      "installed_date": "2025-03-16",
+      "fill_pct": 64.0,
+      "fill_rate_hr": 3.48,
+      "gas_ppm": 21.8,
+      "temp_c": 28.5,
+      "hrs_since_collection": 13.8,
+      "dist_sensitive_m": 924,
+      "landmark": "Metro Plaza",
+      "battery_pct": 87,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 47.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-092",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.66214,
+      "lng": 77.30379,
+      "type": "wet",
+      "capacity_l": 360,
+      "installed_date": "2025-12-12",
+      "fill_pct": 63.7,
+      "fill_rate_hr": 5.2,
+      "gas_ppm": 51.2,
+      "temp_c": 35.5,
+      "hrs_since_collection": 11.8,
+      "dist_sensitive_m": 148,
+      "landmark": "Community Park",
+      "battery_pct": 82,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 56.6,
+      "fuzzy_level": "Medium"
+    },
+    {
+      "id": "BIN-093",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.66473,
+      "lng": 77.28227,
+      "type": "wet",
+      "capacity_l": 660,
+      "installed_date": "2025-03-11",
+      "fill_pct": 82.1,
+      "fill_rate_hr": 3.0,
+      "gas_ppm": 54.0,
+      "temp_c": 34.6,
+      "hrs_since_collection": 23.2,
+      "dist_sensitive_m": 96,
+      "landmark": "District Hospital",
+      "battery_pct": 56,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 85.5,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-094",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.69355,
+      "lng": 77.29462,
+      "type": "dry",
+      "capacity_l": 1100,
+      "installed_date": "2025-10-15",
+      "fill_pct": 84.7,
+      "fill_rate_hr": 5.23,
+      "gas_ppm": 29.0,
+      "temp_c": 26.9,
+      "hrs_since_collection": 21.3,
+      "dist_sensitive_m": 91,
+      "landmark": "District Hospital",
+      "battery_pct": 81,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.5,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-095",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.6719,
+      "lng": 77.28597,
+      "type": "hazardous",
+      "capacity_l": 660,
+      "installed_date": "2025-12-02",
+      "fill_pct": 97.0,
+      "fill_rate_hr": 5.26,
+      "gas_ppm": 32.5,
+      "temp_c": 28.3,
+      "hrs_since_collection": 17.5,
+      "dist_sensitive_m": 34,
+      "landmark": "District Hospital",
+      "battery_pct": 71,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 84.0,
+      "fuzzy_level": "Urgent"
+    },
+    {
+      "id": "BIN-096",
+      "ward_id": "W08",
+      "ward_name": "Shahdara",
+      "zone": "MCD East",
+      "ward_type": "Mixed",
+      "lat": 28.68258,
+      "lng": 77.28444,
+      "type": "wet",
+      "capacity_l": 1100,
+      "installed_date": "2025-12-09",
+      "fill_pct": 94.8,
+      "fill_rate_hr": 3.09,
+      "gas_ppm": 67.3,
+      "temp_c": 34.9,
+      "hrs_since_collection": 27.1,
+      "dist_sensitive_m": 159,
+      "landmark": "Metro Plaza",
+      "battery_pct": 75,
+      "offline": false,
+      "is_simulated": true,
+      "fuzzy_score": 83.3,
+      "fuzzy_level": "Urgent"
+    }
+  ],
+  "daily_series": [
+    {
+      "date": "2026-10-30",
+      "weekday": "Fri",
+      "wet": 165.5,
+      "dry": 82.9,
+      "recyclable": 52.2,
+      "sanitary": 14.7,
+      "hazardous": 6.4,
+      "total": 321.7,
+      "diversion_pct": 66.1,
+      "recycling_pct": 30.9,
+      "event": null
+    },
+    {
+      "date": "2026-10-31",
+      "weekday": "Sat",
+      "wet": 174.8,
+      "dry": 87.2,
+      "recyclable": 47.6,
+      "sanitary": 21.1,
+      "hazardous": 11.1,
+      "total": 341.8,
+      "diversion_pct": 65.3,
+      "recycling_pct": 30.5,
+      "event": null
+    },
+    {
+      "date": "2026-11-01",
+      "weekday": "Sun",
+      "wet": 255.2,
+      "dry": 124.9,
+      "recyclable": 66.8,
+      "sanitary": 35.3,
+      "hazardous": 26.4,
+      "total": 508.6,
+      "diversion_pct": 63.9,
+      "recycling_pct": 28.3,
+      "event": "Diwali Surge"
+    },
+    {
+      "date": "2026-11-02",
+      "weekday": "Mon",
+      "wet": 159.1,
+      "dry": 82.7,
+      "recyclable": 47.8,
+      "sanitary": 19.2,
+      "hazardous": 16.7,
+      "total": 325.5,
+      "diversion_pct": 62.5,
+      "recycling_pct": 27.9,
+      "event": null
+    },
+    {
+      "date": "2026-11-03",
+      "weekday": "Tue",
+      "wet": 167.8,
+      "dry": 80.9,
+      "recyclable": 49.0,
+      "sanitary": 20.4,
+      "hazardous": 8.5,
+      "total": 326.6,
+      "diversion_pct": 62.7,
+      "recycling_pct": 31.1,
+      "event": null
+    },
+    {
+      "date": "2026-11-04",
+      "weekday": "Wed",
+      "wet": 161.4,
+      "dry": 78.2,
+      "recyclable": 43.2,
+      "sanitary": 21.7,
+      "hazardous": 2.0,
+      "total": 306.5,
+      "diversion_pct": 64.8,
+      "recycling_pct": 29.8,
+      "event": null
+    },
+    {
+      "date": "2026-11-05",
+      "weekday": "Thu",
+      "wet": 162.3,
+      "dry": 76.1,
+      "recyclable": 49.3,
+      "sanitary": 21.5,
+      "hazardous": 11.1,
+      "total": 320.3,
+      "diversion_pct": 63.8,
+      "recycling_pct": 27.8,
+      "event": null
+    },
+    {
+      "date": "2026-11-06",
+      "weekday": "Fri",
+      "wet": 171.7,
+      "dry": 81.2,
+      "recyclable": 51.6,
+      "sanitary": 19.2,
+      "hazardous": 4.1,
+      "total": 327.8,
+      "diversion_pct": 62.3,
+      "recycling_pct": 28.0,
+      "event": null
+    },
+    {
+      "date": "2026-11-07",
+      "weekday": "Sat",
+      "wet": 176.1,
+      "dry": 82.0,
+      "recyclable": 49.9,
+      "sanitary": 15.5,
+      "hazardous": 19.4,
+      "total": 342.9,
+      "diversion_pct": 62.0,
+      "recycling_pct": 30.3,
+      "event": null
+    },
+    {
+      "date": "2026-11-08",
+      "weekday": "Sun",
+      "wet": 225.8,
+      "dry": 97.8,
+      "recyclable": 72.0,
+      "sanitary": 26.0,
+      "hazardous": 16.5,
+      "total": 438.1,
+      "diversion_pct": 64.3,
+      "recycling_pct": 31.7,
+      "event": "Chhath Puja"
+    },
+    {
+      "date": "2026-11-09",
+      "weekday": "Mon",
+      "wet": 169.0,
+      "dry": 77.9,
+      "recyclable": 49.1,
+      "sanitary": 20.9,
+      "hazardous": 17.5,
+      "total": 334.4,
+      "diversion_pct": 63.8,
+      "recycling_pct": 28.8,
+      "event": null
+    },
+    {
+      "date": "2026-11-10",
+      "weekday": "Tue",
+      "wet": 169.7,
+      "dry": 89.3,
+      "recyclable": 50.4,
+      "sanitary": 23.0,
+      "hazardous": 2.0,
+      "total": 334.4,
+      "diversion_pct": 64.6,
+      "recycling_pct": 30.4,
+      "event": null
+    },
+    {
+      "date": "2026-11-11",
+      "weekday": "Wed",
+      "wet": 155.7,
+      "dry": 76.9,
+      "recyclable": 50.1,
+      "sanitary": 18.8,
+      "hazardous": 11.6,
+      "total": 313.1,
+      "diversion_pct": 62.4,
+      "recycling_pct": 27.9,
+      "event": null
+    },
+    {
+      "date": "2026-11-12",
+      "weekday": "Thu",
+      "wet": 148.1,
+      "dry": 73.9,
+      "recyclable": 49.4,
+      "sanitary": 18.4,
+      "hazardous": 16.6,
+      "total": 306.4,
+      "diversion_pct": 61.2,
+      "recycling_pct": 29.3,
+      "event": null
+    },
+    {
+      "date": "2026-11-13",
+      "weekday": "Fri",
+      "wet": 172.4,
+      "dry": 70.9,
+      "recyclable": 46.5,
+      "sanitary": 21.8,
+      "hazardous": 6.9,
+      "total": 318.5,
+      "diversion_pct": 65.1,
+      "recycling_pct": 30.2,
+      "event": null
+    },
+    {
+      "date": "2026-11-14",
+      "weekday": "Sat",
+      "wet": 185.1,
+      "dry": 89.6,
+      "recyclable": 51.0,
+      "sanitary": 23.1,
+      "hazardous": 10.7,
+      "total": 359.5,
+      "diversion_pct": 62.7,
+      "recycling_pct": 30.0,
+      "event": null
+    },
+    {
+      "date": "2026-11-15",
+      "weekday": "Sun",
+      "wet": 180.3,
+      "dry": 86.3,
+      "recyclable": 51.8,
+      "sanitary": 19.7,
+      "hazardous": 22.0,
+      "total": 360.1,
+      "diversion_pct": 64.2,
+      "recycling_pct": 28.5,
+      "event": null
+    },
+    {
+      "date": "2026-11-16",
+      "weekday": "Mon",
+      "wet": 145.0,
+      "dry": 73.1,
+      "recyclable": 40.7,
+      "sanitary": 16.8,
+      "hazardous": 18.7,
+      "total": 294.3,
+      "diversion_pct": 63.9,
+      "recycling_pct": 31.3,
+      "event": "Heavy Rain"
+    },
+    {
+      "date": "2026-11-17",
+      "weekday": "Tue",
+      "wet": 163.8,
+      "dry": 79.5,
+      "recyclable": 41.7,
+      "sanitary": 19.3,
+      "hazardous": 18.8,
+      "total": 323.1,
+      "diversion_pct": 67.7,
+      "recycling_pct": 30.1,
+      "event": null
+    },
+    {
+      "date": "2026-11-18",
+      "weekday": "Wed",
+      "wet": 166.1,
+      "dry": 80.4,
+      "recyclable": 41.7,
+      "sanitary": 16.5,
+      "hazardous": 15.9,
+      "total": 320.6,
+      "diversion_pct": 65.4,
+      "recycling_pct": 29.2,
+      "event": null
+    },
+    {
+      "date": "2026-11-19",
+      "weekday": "Thu",
+      "wet": 168.0,
+      "dry": 72.1,
+      "recyclable": 45.7,
+      "sanitary": 15.4,
+      "hazardous": 31.3,
+      "total": 332.5,
+      "diversion_pct": 64.9,
+      "recycling_pct": 29.9,
+      "event": null
+    },
+    {
+      "date": "2026-11-20",
+      "weekday": "Fri",
+      "wet": 166.3,
+      "dry": 80.4,
+      "recyclable": 46.9,
+      "sanitary": 15.6,
+      "hazardous": 6.8,
+      "total": 316.0,
+      "diversion_pct": 66.2,
+      "recycling_pct": 30.8,
+      "event": null
+    },
+    {
+      "date": "2026-11-21",
+      "weekday": "Sat",
+      "wet": 189.6,
+      "dry": 81.7,
+      "recyclable": 61.5,
+      "sanitary": 19.9,
+      "hazardous": 8.6,
+      "total": 361.3,
+      "diversion_pct": 66.5,
+      "recycling_pct": 28.4,
+      "event": null
+    },
+    {
+      "date": "2026-11-22",
+      "weekday": "Sun",
+      "wet": 186.2,
+      "dry": 82.8,
+      "recyclable": 55.4,
+      "sanitary": 21.4,
+      "hazardous": 3.8,
+      "total": 349.6,
+      "diversion_pct": 65.4,
+      "recycling_pct": 31.9,
+      "event": null
+    },
+    {
+      "date": "2026-11-23",
+      "weekday": "Mon",
+      "wet": 153.6,
+      "dry": 73.2,
+      "recyclable": 49.4,
+      "sanitary": 19.7,
+      "hazardous": 21.9,
+      "total": 317.8,
+      "diversion_pct": 63.5,
+      "recycling_pct": 29.7,
+      "event": null
+    },
+    {
+      "date": "2026-11-24",
+      "weekday": "Tue",
+      "wet": 182.9,
+      "dry": 81.0,
+      "recyclable": 52.1,
+      "sanitary": 20.4,
+      "hazardous": 26.1,
+      "total": 362.5,
+      "diversion_pct": 66.9,
+      "recycling_pct": 31.5,
+      "event": "Market Drive"
+    },
+    {
+      "date": "2026-11-25",
+      "weekday": "Wed",
+      "wet": 160.6,
+      "dry": 77.0,
+      "recyclable": 45.2,
+      "sanitary": 17.3,
+      "hazardous": 18.5,
+      "total": 318.6,
+      "diversion_pct": 64.6,
+      "recycling_pct": 30.0,
+      "event": null
+    },
+    {
+      "date": "2026-11-26",
+      "weekday": "Thu",
+      "wet": 158.3,
+      "dry": 76.8,
+      "recyclable": 41.4,
+      "sanitary": 18.6,
+      "hazardous": 13.8,
+      "total": 308.9,
+      "diversion_pct": 65.7,
+      "recycling_pct": 31.1,
+      "event": null
+    },
+    {
+      "date": "2026-11-27",
+      "weekday": "Fri",
+      "wet": 156.2,
+      "dry": 71.9,
+      "recyclable": 48.1,
+      "sanitary": 20.8,
+      "hazardous": 22.9,
+      "total": 319.9,
+      "diversion_pct": 63.0,
+      "recycling_pct": 31.2,
+      "event": null
+    },
+    {
+      "date": "2026-11-28",
+      "weekday": "Sat",
+      "wet": 187.7,
+      "dry": 91.2,
+      "recyclable": 52.9,
+      "sanitary": 22.0,
+      "hazardous": 15.9,
+      "total": 369.7,
+      "diversion_pct": 64.0,
+      "recycling_pct": 28.3,
+      "event": null
+    }
+  ],
+  "heatmap_hw": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      2
+    ],
+    [
+      5,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      4
+    ],
+    [
+      7,
+      0,
+      8
+    ],
+    [
+      8,
+      0,
+      9
+    ],
+    [
+      9,
+      0,
+      11
+    ],
+    [
+      10,
+      0,
+      10
+    ],
+    [
+      11,
+      0,
+      11
+    ],
+    [
+      12,
+      0,
+      9
+    ],
+    [
+      13,
+      0,
+      6
+    ],
+    [
+      14,
+      0,
+      6
+    ],
+    [
+      15,
+      0,
+      8
+    ],
+    [
+      16,
+      0,
+      8
+    ],
+    [
+      17,
+      0,
+      11
+    ],
+    [
+      18,
+      0,
+      12
+    ],
+    [
+      19,
+      0,
+      15
+    ],
+    [
+      20,
+      0,
+      15
+    ],
+    [
+      21,
+      0,
+      12
+    ],
+    [
+      22,
+      0,
+      10
+    ],
+    [
+      23,
+      0,
+      6
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      4,
+      1,
+      4
+    ],
+    [
+      5,
+      1,
+      1
+    ],
+    [
+      6,
+      1,
+      3
+    ],
+    [
+      7,
+      1,
+      6
+    ],
+    [
+      8,
+      1,
+      9
+    ],
+    [
+      9,
+      1,
+      8
+    ],
+    [
+      10,
+      1,
+      13
+    ],
+    [
+      11,
+      1,
+      10
+    ],
+    [
+      12,
+      1,
+      7
+    ],
+    [
+      13,
+      1,
+      9
+    ],
+    [
+      14,
+      1,
+      7
+    ],
+    [
+      15,
+      1,
+      6
+    ],
+    [
+      16,
+      1,
+      12
+    ],
+    [
+      17,
+      1,
+      13
+    ],
+    [
+      18,
+      1,
+      14
+    ],
+    [
+      19,
+      1,
+      17
+    ],
+    [
+      20,
+      1,
+      14
+    ],
+    [
+      21,
+      1,
+      12
+    ],
+    [
+      22,
+      1,
+      8
+    ],
+    [
+      23,
+      1,
+      6
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      1
+    ],
+    [
+      4,
+      2,
+      1
+    ],
+    [
+      5,
+      2,
+      0
+    ],
+    [
+      6,
+      2,
+      1
+    ],
+    [
+      7,
+      2,
+      7
+    ],
+    [
+      8,
+      2,
+      5
+    ],
+    [
+      9,
+      2,
+      11
+    ],
+    [
+      10,
+      2,
+      10
+    ],
+    [
+      11,
+      2,
+      12
+    ],
+    [
+      12,
+      2,
+      8
+    ],
+    [
+      13,
+      2,
+      8
+    ],
+    [
+      14,
+      2,
+      6
+    ],
+    [
+      15,
+      2,
+      7
+    ],
+    [
+      16,
+      2,
+      10
+    ],
+    [
+      17,
+      2,
+      11
+    ],
+    [
+      18,
+      2,
+      15
+    ],
+    [
+      19,
+      2,
+      13
+    ],
+    [
+      20,
+      2,
+      14
+    ],
+    [
+      21,
+      2,
+      13
+    ],
+    [
+      22,
+      2,
+      9
+    ],
+    [
+      23,
+      2,
+      8
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      1,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0
+    ],
+    [
+      3,
+      3,
+      1
+    ],
+    [
+      4,
+      3,
+      2
+    ],
+    [
+      5,
+      3,
+      2
+    ],
+    [
+      6,
+      3,
+      2
+    ],
+    [
+      7,
+      3,
+      7
+    ],
+    [
+      8,
+      3,
+      7
+    ],
+    [
+      9,
+      3,
+      12
+    ],
+    [
+      10,
+      3,
+      15
+    ],
+    [
+      11,
+      3,
+      11
+    ],
+    [
+      12,
+      3,
+      10
+    ],
+    [
+      13,
+      3,
+      7
+    ],
+    [
+      14,
+      3,
+      4
+    ],
+    [
+      15,
+      3,
+      6
+    ],
+    [
+      16,
+      3,
+      8
+    ],
+    [
+      17,
+      3,
+      10
+    ],
+    [
+      18,
+      3,
+      16
+    ],
+    [
+      19,
+      3,
+      15
+    ],
+    [
+      20,
+      3,
+      14
+    ],
+    [
+      21,
+      3,
+      11
+    ],
+    [
+      22,
+      3,
+      8
+    ],
+    [
+      23,
+      3,
+      7
+    ],
+    [
+      0,
+      4,
+      0
+    ],
+    [
+      1,
+      4,
+      1
+    ],
+    [
+      2,
+      4,
+      0
+    ],
+    [
+      3,
+      4,
+      0
+    ],
+    [
+      4,
+      4,
+      0
+    ],
+    [
+      5,
+      4,
+      0
+    ],
+    [
+      6,
+      4,
+      3
+    ],
+    [
+      7,
+      4,
+      6
+    ],
+    [
+      8,
+      4,
+      6
+    ],
+    [
+      9,
+      4,
+      10
+    ],
+    [
+      10,
+      4,
+      11
+    ],
+    [
+      11,
+      4,
+      7
+    ],
+    [
+      12,
+      4,
+      8
+    ],
+    [
+      13,
+      4,
+      8
+    ],
+    [
+      14,
+      4,
+      7
+    ],
+    [
+      15,
+      4,
+      6
+    ],
+    [
+      16,
+      4,
+      10
+    ],
+    [
+      17,
+      4,
+      13
+    ],
+    [
+      18,
+      4,
+      15
+    ],
+    [
+      19,
+      4,
+      15
+    ],
+    [
+      20,
+      4,
+      13
+    ],
+    [
+      21,
+      4,
+      11
+    ],
+    [
+      22,
+      4,
+      9
+    ],
+    [
+      23,
+      4,
+      6
+    ],
+    [
+      0,
+      5,
+      1
+    ],
+    [
+      1,
+      5,
+      0
+    ],
+    [
+      2,
+      5,
+      1
+    ],
+    [
+      3,
+      5,
+      1
+    ],
+    [
+      4,
+      5,
+      2
+    ],
+    [
+      5,
+      5,
+      4
+    ],
+    [
+      6,
+      5,
+      3
+    ],
+    [
+      7,
+      5,
+      5
+    ],
+    [
+      8,
+      5,
+      13
+    ],
+    [
+      9,
+      5,
+      14
+    ],
+    [
+      10,
+      5,
+      12
+    ],
+    [
+      11,
+      5,
+      12
+    ],
+    [
+      12,
+      5,
+      13
+    ],
+    [
+      13,
+      5,
+      9
+    ],
+    [
+      14,
+      5,
+      8
+    ],
+    [
+      15,
+      5,
+      11
+    ],
+    [
+      16,
+      5,
+      10
+    ],
+    [
+      17,
+      5,
+      14
+    ],
+    [
+      18,
+      5,
+      18
+    ],
+    [
+      19,
+      5,
+      20
+    ],
+    [
+      20,
+      5,
+      19
+    ],
+    [
+      21,
+      5,
+      16
+    ],
+    [
+      22,
+      5,
+      11
+    ],
+    [
+      23,
+      5,
+      8
+    ],
+    [
+      0,
+      6,
+      0
+    ],
+    [
+      1,
+      6,
+      0
+    ],
+    [
+      2,
+      6,
+      0
+    ],
+    [
+      3,
+      6,
+      1
+    ],
+    [
+      4,
+      6,
+      2
+    ],
+    [
+      5,
+      6,
+      3
+    ],
+    [
+      6,
+      6,
+      5
+    ],
+    [
+      7,
+      6,
+      6
+    ],
+    [
+      8,
+      6,
+      11
+    ],
+    [
+      9,
+      6,
+      13
+    ],
+    [
+      10,
+      6,
+      14
+    ],
+    [
+      11,
+      6,
+      17
+    ],
+    [
+      12,
+      6,
+      11
+    ],
+    [
+      13,
+      6,
+      10
+    ],
+    [
+      14,
+      6,
+      10
+    ],
+    [
+      15,
+      6,
+      9
+    ],
+    [
+      16,
+      6,
+      15
+    ],
+    [
+      17,
+      6,
+      15
+    ],
+    [
+      18,
+      6,
+      18
+    ],
+    [
+      19,
+      6,
+      18
+    ],
+    [
+      20,
+      6,
+      17
+    ],
+    [
+      21,
+      6,
+      15
+    ],
+    [
+      22,
+      6,
+      12
+    ],
+    [
+      23,
+      6,
+      7
+    ]
+  ],
+  "ml_overflow": {
+    "split": {
+      "train": 1432,
+      "val": 478,
+      "test": 478,
+      "method": "Strict chronological (no shuffle)"
+    },
+    "models": [
+      {
+        "name": "Temporal Neural Net (MLP/GRU-lag)",
+        "mae": 11.1,
+        "rmse": 16.31,
+        "roc_auc": 0.795,
+        "roc_auc_24h": 0.774
+      },
+      {
+        "name": "Gradient Boosting (XGBoost-style)",
+        "mae": 10.64,
+        "rmse": 15.3,
+        "roc_auc": 0.834,
+        "roc_auc_24h": 0.816
+      },
+      {
+        "name": "Persistence + Rolling Rate Baseline",
+        "mae": 24.2,
+        "rmse": 38.08,
+        "roc_auc": 0.733,
+        "roc_auc_24h": 0.701
+      }
+    ],
+    "calibration": [
+      {
+        "pred_prob": 0.028,
+        "obs_rate": 0.091,
+        "count": 296
+      },
+      {
+        "pred_prob": 0.188,
+        "obs_rate": 0.267,
+        "count": 75
+      },
+      {
+        "pred_prob": 0.314,
+        "obs_rate": 0.346,
+        "count": 81
+      },
+      {
+        "pred_prob": 0.415,
+        "obs_rate": 0.5,
+        "count": 18
+      },
+      {
+        "pred_prob": 0.551,
+        "obs_rate": 1.0,
+        "count": 8
+      }
+    ],
+    "feature_importance": [
+      {
+        "feature": "Hours Since Pickup",
+        "importance": 7.472
+      },
+      {
+        "feature": "Rolling Fill Rate",
+        "importance": 6.319
+      },
+      {
+        "feature": "Fill Lag 1h",
+        "importance": 3.033
+      },
+      {
+        "feature": "Fill Lag 3h",
+        "importance": 2.458
+      },
+      {
+        "feature": "Fill Lag 6h",
+        "importance": 1.731
+      },
+      {
+        "feature": "Hour (sin)",
+        "importance": 0.839
+      },
+      {
+        "feature": "Hour (cos)",
+        "importance": 0.833
+      },
+      {
+        "feature": "Temperature",
+        "importance": 0.701
+      }
+    ],
+    "pred_vs_actual": [
+      {
+        "step": "T+1h",
+        "actual": 47.4,
+        "nn_pred": 49.2,
+        "gb_pred": 43.5,
+        "ci_low": 28.4,
+        "ci_high": 70.0
+      },
+      {
+        "step": "T+2h",
+        "actual": 49.4,
+        "nn_pred": 45.9,
+        "gb_pred": 44.1,
+        "ci_low": 25.1,
+        "ci_high": 66.7
+      },
+      {
+        "step": "T+3h",
+        "actual": 51.2,
+        "nn_pred": 43.9,
+        "gb_pred": 44.1,
+        "ci_low": 23.1,
+        "ci_high": 64.7
+      },
+      {
+        "step": "T+4h",
+        "actual": 52.9,
+        "nn_pred": 59.6,
+        "gb_pred": 58.7,
+        "ci_low": 38.8,
+        "ci_high": 80.4
+      },
+      {
+        "step": "T+5h",
+        "actual": 56.4,
+        "nn_pred": 59.8,
+        "gb_pred": 58.7,
+        "ci_low": 39.0,
+        "ci_high": 80.6
+      },
+      {
+        "step": "T+6h",
+        "actual": 59.9,
+        "nn_pred": 62.1,
+        "gb_pred": 67.1,
+        "ci_low": 41.3,
+        "ci_high": 82.9
+      },
+      {
+        "step": "T+7h",
+        "actual": 62.6,
+        "nn_pred": 57.8,
+        "gb_pred": 67.1,
+        "ci_low": 37.0,
+        "ci_high": 78.6
+      },
+      {
+        "step": "T+8h",
+        "actual": 65.0,
+        "nn_pred": 62.0,
+        "gb_pred": 67.7,
+        "ci_low": 41.2,
+        "ci_high": 82.8
+      },
+      {
+        "step": "T+9h",
+        "actual": 68.4,
+        "nn_pred": 67.8,
+        "gb_pred": 72.3,
+        "ci_low": 47.0,
+        "ci_high": 88.6
+      },
+      {
+        "step": "T+10h",
+        "actual": 71.6,
+        "nn_pred": 71.7,
+        "gb_pred": 72.3,
+        "ci_low": 50.9,
+        "ci_high": 92.5
+      },
+      {
+        "step": "T+11h",
+        "actual": 74.8,
+        "nn_pred": 74.6,
+        "gb_pred": 72.3,
+        "ci_low": 53.8,
+        "ci_high": 95.4
+      },
+      {
+        "step": "T+12h",
+        "actual": 78.6,
+        "nn_pred": 76.4,
+        "gb_pred": 72.3,
+        "ci_low": 55.6,
+        "ci_high": 97.2
+      },
+      {
+        "step": "T+13h",
+        "actual": 81.7,
+        "nn_pred": 76.1,
+        "gb_pred": 72.3,
+        "ci_low": 55.3,
+        "ci_high": 96.8
+      },
+      {
+        "step": "T+14h",
+        "actual": 84.7,
+        "nn_pred": 74.4,
+        "gb_pred": 72.3,
+        "ci_low": 53.6,
+        "ci_high": 95.1
+      },
+      {
+        "step": "T+15h",
+        "actual": 88.1,
+        "nn_pred": 69.7,
+        "gb_pred": 72.3,
+        "ci_low": 48.9,
+        "ci_high": 90.5
+      },
+      {
+        "step": "T+16h",
+        "actual": 16.0,
+        "nn_pred": 66.2,
+        "gb_pred": 67.6,
+        "ci_low": 45.4,
+        "ci_high": 86.9
+      },
+      {
+        "step": "T+17h",
+        "actual": 20.0,
+        "nn_pred": 58.4,
+        "gb_pred": 67.6,
+        "ci_low": 37.6,
+        "ci_high": 79.2
+      },
+      {
+        "step": "T+18h",
+        "actual": 22.8,
+        "nn_pred": 51.6,
+        "gb_pred": 58.6,
+        "ci_low": 30.8,
+        "ci_high": 72.4
+      },
+      {
+        "step": "T+19h",
+        "actual": 26.1,
+        "nn_pred": 45.0,
+        "gb_pred": 43.4,
+        "ci_low": 24.2,
+        "ci_high": 65.7
+      },
+      {
+        "step": "T+20h",
+        "actual": 29.5,
+        "nn_pred": 43.3,
+        "gb_pred": 21.5,
+        "ci_low": 22.5,
+        "ci_high": 64.1
+      },
+      {
+        "step": "T+21h",
+        "actual": 32.4,
+        "nn_pred": 34.2,
+        "gb_pred": 21.5,
+        "ci_low": 13.4,
+        "ci_high": 55.0
+      },
+      {
+        "step": "T+22h",
+        "actual": 36.8,
+        "nn_pred": 48.4,
+        "gb_pred": 38.8,
+        "ci_low": 27.6,
+        "ci_high": 69.2
+      },
+      {
+        "step": "T+23h",
+        "actual": 39.0,
+        "nn_pred": 44.9,
+        "gb_pred": 38.8,
+        "ci_low": 24.2,
+        "ci_high": 65.7
+      },
+      {
+        "step": "T+24h",
+        "actual": 41.1,
+        "nn_pred": 41.6,
+        "gb_pred": 38.8,
+        "ci_low": 20.8,
+        "ci_high": 62.4
+      },
+      {
+        "step": "T+25h",
+        "actual": 44.4,
+        "nn_pred": 55.1,
+        "gb_pred": 43.5,
+        "ci_low": 34.3,
+        "ci_high": 75.9
+      },
+      {
+        "step": "T+26h",
+        "actual": 45.9,
+        "nn_pred": 50.6,
+        "gb_pred": 44.1,
+        "ci_low": 29.8,
+        "ci_high": 71.4
+      },
+      {
+        "step": "T+27h",
+        "actual": 47.9,
+        "nn_pred": 45.8,
+        "gb_pred": 44.1,
+        "ci_low": 25.1,
+        "ci_high": 66.6
+      },
+      {
+        "step": "T+28h",
+        "actual": 49.1,
+        "nn_pred": 55.4,
+        "gb_pred": 58.7,
+        "ci_low": 34.7,
+        "ci_high": 76.2
+      },
+      {
+        "step": "T+29h",
+        "actual": 52.0,
+        "nn_pred": 52.9,
+        "gb_pred": 58.7,
+        "ci_low": 32.2,
+        "ci_high": 73.7
+      },
+      {
+        "step": "T+30h",
+        "actual": 54.9,
+        "nn_pred": 53.1,
+        "gb_pred": 58.7,
+        "ci_low": 32.3,
+        "ci_high": 73.8
+      },
+      {
+        "step": "T+31h",
+        "actual": 57.9,
+        "nn_pred": 58.0,
+        "gb_pred": 58.7,
+        "ci_low": 37.2,
+        "ci_high": 78.8
+      },
+      {
+        "step": "T+32h",
+        "actual": 61.0,
+        "nn_pred": 60.1,
+        "gb_pred": 67.7,
+        "ci_low": 39.3,
+        "ci_high": 80.9
+      },
+      {
+        "step": "T+33h",
+        "actual": 63.8,
+        "nn_pred": 65.6,
+        "gb_pred": 72.3,
+        "ci_low": 44.8,
+        "ci_high": 86.4
+      },
+      {
+        "step": "T+34h",
+        "actual": 66.5,
+        "nn_pred": 69.9,
+        "gb_pred": 72.3,
+        "ci_low": 49.1,
+        "ci_high": 90.7
+      },
+      {
+        "step": "T+35h",
+        "actual": 68.6,
+        "nn_pred": 71.9,
+        "gb_pred": 72.3,
+        "ci_low": 51.2,
+        "ci_high": 92.7
+      },
+      {
+        "step": "T+36h",
+        "actual": 72.8,
+        "nn_pred": 73.6,
+        "gb_pred": 72.3,
+        "ci_low": 52.8,
+        "ci_high": 94.3
+      },
+      {
+        "step": "T+37h",
+        "actual": 76.9,
+        "nn_pred": 73.9,
+        "gb_pred": 72.3,
+        "ci_low": 53.1,
+        "ci_high": 94.7
+      },
+      {
+        "step": "T+38h",
+        "actual": 79.6,
+        "nn_pred": 73.2,
+        "gb_pred": 72.3,
+        "ci_low": 52.4,
+        "ci_high": 93.9
+      },
+      {
+        "step": "T+39h",
+        "actual": 82.8,
+        "nn_pred": 72.0,
+        "gb_pred": 72.3,
+        "ci_low": 51.2,
+        "ci_high": 92.8
+      },
+      {
+        "step": "T+40h",
+        "actual": 85.8,
+        "nn_pred": 69.7,
+        "gb_pred": 72.3,
+        "ci_low": 48.9,
+        "ci_high": 90.5
+      },
+      {
+        "step": "T+41h",
+        "actual": 88.1,
+        "nn_pred": 68.0,
+        "gb_pred": 72.3,
+        "ci_low": 47.2,
+        "ci_high": 88.8
+      },
+      {
+        "step": "T+42h",
+        "actual": 91.8,
+        "nn_pred": 61.2,
+        "gb_pred": 67.6,
+        "ci_low": 40.4,
+        "ci_high": 82.0
+      },
+      {
+        "step": "T+43h",
+        "actual": 95.3,
+        "nn_pred": 50.7,
+        "gb_pred": 67.6,
+        "ci_low": 29.9,
+        "ci_high": 71.5
+      },
+      {
+        "step": "T+44h",
+        "actual": 10.5,
+        "nn_pred": 44.4,
+        "gb_pred": 36.7,
+        "ci_low": 23.7,
+        "ci_high": 65.2
+      },
+      {
+        "step": "T+45h",
+        "actual": 12.9,
+        "nn_pred": 38.5,
+        "gb_pred": 21.5,
+        "ci_low": 17.7,
+        "ci_high": 59.3
+      },
+      {
+        "step": "T+46h",
+        "actual": 16.0,
+        "nn_pred": 33.5,
+        "gb_pred": 21.5,
+        "ci_low": 12.7,
+        "ci_high": 54.3
+      },
+      {
+        "step": "T+47h",
+        "actual": 19.1,
+        "nn_pred": 27.5,
+        "gb_pred": 21.5,
+        "ci_low": 6.7,
+        "ci_high": 48.3
+      },
+      {
+        "step": "T+48h",
+        "actual": 21.1,
+        "nn_pred": 20.4,
+        "gb_pred": 21.5,
+        "ci_low": 0.0,
+        "ci_high": 41.2
+      }
+    ],
+    "uncertainty_sd": 16.24
+  },
+  "ml_clustering": {
+    "elbow": [
+      {
+        "k": 2,
+        "inertia": 423.6,
+        "silhouette": 0.269
+      },
+      {
+        "k": 3,
+        "inertia": 345.5,
+        "silhouette": 0.248
+      },
+      {
+        "k": 4,
+        "inertia": 295.5,
+        "silhouette": 0.258
+      },
+      {
+        "k": 5,
+        "inertia": 244.5,
+        "silhouette": 0.254
+      },
+      {
+        "k": 6,
+        "inertia": 233.7,
+        "silhouette": 0.227
+      }
+    ],
+    "pca_var_explained": [
+      34.7,
+      25.2
+    ],
+    "dbscan_hotspots_found": 6,
+    "points": [
+      {
+        "bin_id": "BIN-001",
+        "ward": "Connaught Place",
+        "type": "sanitary",
+        "fill_pct": 76.7,
+        "fill_rate": 4.26,
+        "pc1": 0.817,
+        "pc2": -0.099,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.63335,
+        "lng": 77.19752
+      },
+      {
+        "bin_id": "BIN-002",
+        "ward": "Connaught Place",
+        "type": "wet",
+        "fill_pct": 61.3,
+        "fill_rate": 5.95,
+        "pc1": -1.19,
+        "pc2": 1.534,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 0,
+        "lat": 28.62055,
+        "lng": 77.21443
+      },
+      {
+        "bin_id": "BIN-003",
+        "ward": "Connaught Place",
+        "type": "hazardous",
+        "fill_pct": 95.7,
+        "fill_rate": 4.48,
+        "pc1": 0.406,
+        "pc2": -0.592,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.63474,
+        "lng": 77.2357
+      },
+      {
+        "bin_id": "BIN-004",
+        "ward": "Connaught Place",
+        "type": "wet",
+        "fill_pct": 87.1,
+        "fill_rate": 4.68,
+        "pc1": -2.276,
+        "pc2": -0.287,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.62268,
+        "lng": 77.21279
+      },
+      {
+        "bin_id": "BIN-005",
+        "ward": "Connaught Place",
+        "type": "dry",
+        "fill_pct": 77.3,
+        "fill_rate": 5.25,
+        "pc1": 0.089,
+        "pc2": 0.827,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.62697,
+        "lng": 77.22794
+      },
+      {
+        "bin_id": "BIN-006",
+        "ward": "Connaught Place",
+        "type": "wet",
+        "fill_pct": 77.3,
+        "fill_rate": 5.3,
+        "pc1": -1.55,
+        "pc2": 0.531,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.61753,
+        "lng": 77.19897
+      },
+      {
+        "bin_id": "BIN-007",
+        "ward": "Connaught Place",
+        "type": "dry",
+        "fill_pct": 72.4,
+        "fill_rate": 4.14,
+        "pc1": 0.742,
+        "pc2": 0.548,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.63536,
+        "lng": 77.20437
+      },
+      {
+        "bin_id": "BIN-008",
+        "ward": "Connaught Place",
+        "type": "dry",
+        "fill_pct": 56.2,
+        "fill_rate": 4.24,
+        "pc1": 0.726,
+        "pc2": 0.781,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.62584,
+        "lng": 77.22559
+      },
+      {
+        "bin_id": "BIN-009",
+        "ward": "Connaught Place",
+        "type": "dry",
+        "fill_pct": 54.8,
+        "fill_rate": 4.81,
+        "pc1": 0.979,
+        "pc2": 1.229,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.63079,
+        "lng": 77.20365
+      },
+      {
+        "bin_id": "BIN-010",
+        "ward": "Connaught Place",
+        "type": "wet",
+        "fill_pct": 54.9,
+        "fill_rate": 4.95,
+        "pc1": -0.761,
+        "pc2": 0.292,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 0,
+        "lat": 28.61981,
+        "lng": 77.20532
+      },
+      {
+        "bin_id": "BIN-011",
+        "ward": "Connaught Place",
+        "type": "dry",
+        "fill_pct": 77.2,
+        "fill_rate": 4.43,
+        "pc1": 0.998,
+        "pc2": 0.469,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.63294,
+        "lng": 77.20024
+      },
+      {
+        "bin_id": "BIN-012",
+        "ward": "Connaught Place",
+        "type": "wet",
+        "fill_pct": 90.2,
+        "fill_rate": 3.61,
+        "pc1": -1.633,
+        "pc2": -1.839,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.62451,
+        "lng": 77.19578
+      },
+      {
+        "bin_id": "BIN-013",
+        "ward": "Chandni Chowk",
+        "type": "hazardous",
+        "fill_pct": 85.9,
+        "fill_rate": 5.79,
+        "pc1": -0.5,
+        "pc2": 0.812,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.6456,
+        "lng": 77.21559
+      },
+      {
+        "bin_id": "BIN-014",
+        "ward": "Chandni Chowk",
+        "type": "wet",
+        "fill_pct": 97.0,
+        "fill_rate": 4.25,
+        "pc1": -1.931,
+        "pc2": -1.252,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.63713,
+        "lng": 77.21388
+      },
+      {
+        "bin_id": "BIN-015",
+        "ward": "Chandni Chowk",
+        "type": "dry",
+        "fill_pct": 65.0,
+        "fill_rate": 4.51,
+        "pc1": 0.956,
+        "pc2": 1.176,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.66608,
+        "lng": 77.23139
+      },
+      {
+        "bin_id": "BIN-016",
+        "ward": "Chandni Chowk",
+        "type": "dry",
+        "fill_pct": 83.9,
+        "fill_rate": 5.74,
+        "pc1": -0.028,
+        "pc2": 0.876,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.647,
+        "lng": 77.24233
+      },
+      {
+        "bin_id": "BIN-017",
+        "ward": "Chandni Chowk",
+        "type": "dry",
+        "fill_pct": 74.3,
+        "fill_rate": 4.75,
+        "pc1": 0.748,
+        "pc2": 1.1,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.64121,
+        "lng": 77.22685
+      },
+      {
+        "bin_id": "BIN-018",
+        "ward": "Chandni Chowk",
+        "type": "wet",
+        "fill_pct": 97.0,
+        "fill_rate": 4.18,
+        "pc1": -1.608,
+        "pc2": -1.872,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.63126,
+        "lng": 77.2127
+      },
+      {
+        "bin_id": "BIN-019",
+        "ward": "Chandni Chowk",
+        "type": "wet",
+        "fill_pct": 92.6,
+        "fill_rate": 4.86,
+        "pc1": -2.794,
+        "pc2": -0.818,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.65538,
+        "lng": 77.22579
+      },
+      {
+        "bin_id": "BIN-020",
+        "ward": "Chandni Chowk",
+        "type": "wet",
+        "fill_pct": 67.0,
+        "fill_rate": 6.78,
+        "pc1": -2.623,
+        "pc2": 2.015,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.65408,
+        "lng": 77.22913
+      },
+      {
+        "bin_id": "BIN-021",
+        "ward": "Chandni Chowk",
+        "type": "dry",
+        "fill_pct": 91.1,
+        "fill_rate": 7.09,
+        "pc1": 0.119,
+        "pc2": 1.785,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.64541,
+        "lng": 77.23346
+      },
+      {
+        "bin_id": "BIN-022",
+        "ward": "Chandni Chowk",
+        "type": "wet",
+        "fill_pct": 81.8,
+        "fill_rate": 6.9,
+        "pc1": -2.475,
+        "pc2": 0.798,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.6696,
+        "lng": 77.21189
+      },
+      {
+        "bin_id": "BIN-023",
+        "ward": "Chandni Chowk",
+        "type": "dry",
+        "fill_pct": 97.0,
+        "fill_rate": 5.26,
+        "pc1": -0.789,
+        "pc2": -0.535,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.65971,
+        "lng": 77.22674
+      },
+      {
+        "bin_id": "BIN-024",
+        "ward": "Chandni Chowk",
+        "type": "sanitary",
+        "fill_pct": 65.0,
+        "fill_rate": 4.73,
+        "pc1": 0.895,
+        "pc2": 0.794,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.6449,
+        "lng": 77.24843
+      },
+      {
+        "bin_id": "BIN-025",
+        "ward": "Karol Bagh",
+        "type": "dry",
+        "fill_pct": 97.0,
+        "fill_rate": 5.37,
+        "pc1": -0.926,
+        "pc2": -0.187,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.65645,
+        "lng": 77.21029
+      },
+      {
+        "bin_id": "BIN-026",
+        "ward": "Karol Bagh",
+        "type": "wet",
+        "fill_pct": 77.7,
+        "fill_rate": 6.6,
+        "pc1": -1.638,
+        "pc2": 1.195,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.6424,
+        "lng": 77.18913
+      },
+      {
+        "bin_id": "BIN-027",
+        "ward": "Karol Bagh",
+        "type": "wet",
+        "fill_pct": 97.0,
+        "fill_rate": 4.46,
+        "pc1": -2.526,
+        "pc2": -0.888,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.66132,
+        "lng": 77.201
+      },
+      {
+        "bin_id": "BIN-028",
+        "ward": "Karol Bagh",
+        "type": "wet",
+        "fill_pct": 88.8,
+        "fill_rate": 5.74,
+        "pc1": -2.034,
+        "pc2": 0.072,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.65767,
+        "lng": 77.19422
+      },
+      {
+        "bin_id": "BIN-029",
+        "ward": "Karol Bagh",
+        "type": "hazardous",
+        "fill_pct": 95.8,
+        "fill_rate": 2.78,
+        "pc1": 0.325,
+        "pc2": -1.96,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.65406,
+        "lng": 77.20075
+      },
+      {
+        "bin_id": "BIN-030",
+        "ward": "Karol Bagh",
+        "type": "wet",
+        "fill_pct": 97.0,
+        "fill_rate": 5.07,
+        "pc1": -2.043,
+        "pc2": -0.257,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.66388,
+        "lng": 77.20683
+      },
+      {
+        "bin_id": "BIN-031",
+        "ward": "Karol Bagh",
+        "type": "wet",
+        "fill_pct": 45.3,
+        "fill_rate": 5.99,
+        "pc1": -0.48,
+        "pc2": 2.449,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 0,
+        "lat": 28.67083,
+        "lng": 77.17431
+      },
+      {
+        "bin_id": "BIN-032",
+        "ward": "Karol Bagh",
+        "type": "wet",
+        "fill_pct": 97.0,
+        "fill_rate": 5.39,
+        "pc1": -2.208,
+        "pc2": -0.918,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.65588,
+        "lng": 77.20675
+      },
+      {
+        "bin_id": "BIN-033",
+        "ward": "Karol Bagh",
+        "type": "dry",
+        "fill_pct": 49.8,
+        "fill_rate": 2.69,
+        "pc1": 2.235,
+        "pc2": 0.146,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 0,
+        "lat": 28.66374,
+        "lng": 77.18075
+      },
+      {
+        "bin_id": "BIN-034",
+        "ward": "Karol Bagh",
+        "type": "dry",
+        "fill_pct": 58.3,
+        "fill_rate": 4.97,
+        "pc1": 0.26,
+        "pc2": 0.747,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 0,
+        "lat": 28.64742,
+        "lng": 77.18749
+      },
+      {
+        "bin_id": "BIN-035",
+        "ward": "Karol Bagh",
+        "type": "wet",
+        "fill_pct": 92.7,
+        "fill_rate": 6.16,
+        "pc1": -3.049,
+        "pc2": 0.083,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 0,
+        "lat": 28.65003,
+        "lng": 77.18155
+      },
+      {
+        "bin_id": "BIN-036",
+        "ward": "Karol Bagh",
+        "type": "wet",
+        "fill_pct": 23.7,
+        "fill_rate": 4.37,
+        "pc1": -0.658,
+        "pc2": 2.014,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": -1,
+        "lat": 28.63,
+        "lng": 77.17296
+      },
+      {
+        "bin_id": "BIN-037",
+        "ward": "Rohini Sector 13",
+        "type": "wet",
+        "fill_pct": 71.6,
+        "fill_rate": 5.18,
+        "pc1": -1.328,
+        "pc2": 0.278,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 1,
+        "lat": 28.71709,
+        "lng": 77.12297
+      },
+      {
+        "bin_id": "BIN-038",
+        "ward": "Rohini Sector 13",
+        "type": "dry",
+        "fill_pct": 63.1,
+        "fill_rate": 1.66,
+        "pc1": 2.193,
+        "pc2": -3.195,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 1,
+        "lat": 28.71745,
+        "lng": 77.1271
+      },
+      {
+        "bin_id": "BIN-039",
+        "ward": "Rohini Sector 13",
+        "type": "dry",
+        "fill_pct": 35.4,
+        "fill_rate": 4.16,
+        "pc1": 1.652,
+        "pc2": 1.675,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 1,
+        "lat": 28.70691,
+        "lng": 77.12697
+      },
+      {
+        "bin_id": "BIN-040",
+        "ward": "Rohini Sector 13",
+        "type": "wet",
+        "fill_pct": 53.2,
+        "fill_rate": 3.75,
+        "pc1": -0.631,
+        "pc2": 0.075,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 1,
+        "lat": 28.70771,
+        "lng": 77.11161
+      },
+      {
+        "bin_id": "BIN-041",
+        "ward": "Rohini Sector 13",
+        "type": "dry",
+        "fill_pct": 58.1,
+        "fill_rate": 1.78,
+        "pc1": 1.857,
+        "pc2": -2.226,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 1,
+        "lat": 28.72203,
+        "lng": 77.12626
+      },
+      {
+        "bin_id": "BIN-042",
+        "ward": "Rohini Sector 13",
+        "type": "dry",
+        "fill_pct": 85.1,
+        "fill_rate": 2.04,
+        "pc1": 1.683,
+        "pc2": -3.142,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 1,
+        "lat": 28.70421,
+        "lng": 77.13257
+      },
+      {
+        "bin_id": "BIN-043",
+        "ward": "Rohini Sector 13",
+        "type": "hazardous",
+        "fill_pct": 42.6,
+        "fill_rate": 2.68,
+        "pc1": 2.112,
+        "pc2": 0.189,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 1,
+        "lat": 28.72494,
+        "lng": 77.1269
+      },
+      {
+        "bin_id": "BIN-044",
+        "ward": "Rohini Sector 13",
+        "type": "sanitary",
+        "fill_pct": 42.9,
+        "fill_rate": 4.98,
+        "pc1": 1.536,
+        "pc2": 2.048,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 1,
+        "lat": 28.70034,
+        "lng": 77.12936
+      },
+      {
+        "bin_id": "BIN-045",
+        "ward": "Rohini Sector 13",
+        "type": "wet",
+        "fill_pct": 46.8,
+        "fill_rate": 1.25,
+        "pc1": 1.481,
+        "pc2": -2.954,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 1,
+        "lat": 28.71147,
+        "lng": 77.14035
+      },
+      {
+        "bin_id": "BIN-046",
+        "ward": "Rohini Sector 13",
+        "type": "wet",
+        "fill_pct": 21.6,
+        "fill_rate": 3.56,
+        "pc1": 1.09,
+        "pc2": 1.962,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 1,
+        "lat": 28.72369,
+        "lng": 77.14863
+      },
+      {
+        "bin_id": "BIN-047",
+        "ward": "Rohini Sector 13",
+        "type": "dry",
+        "fill_pct": 54.2,
+        "fill_rate": 2.39,
+        "pc1": 2.137,
+        "pc2": -0.254,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 1,
+        "lat": 28.71951,
+        "lng": 77.11357
+      },
+      {
+        "bin_id": "BIN-048",
+        "ward": "Rohini Sector 13",
+        "type": "wet",
+        "fill_pct": 97.0,
+        "fill_rate": 3.85,
+        "pc1": -2.174,
+        "pc2": -2.12,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 1,
+        "lat": 28.72463,
+        "lng": 77.12727
+      },
+      {
+        "bin_id": "BIN-049",
+        "ward": "Dwarka Sector 10",
+        "type": "dry",
+        "fill_pct": 57.0,
+        "fill_rate": 2.9,
+        "pc1": 1.582,
+        "pc2": -0.144,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 2,
+        "lat": 28.57721,
+        "lng": 77.05225
+      },
+      {
+        "bin_id": "BIN-050",
+        "ward": "Dwarka Sector 10",
+        "type": "wet",
+        "fill_pct": 32.5,
+        "fill_rate": 2.17,
+        "pc1": 0.37,
+        "pc2": -0.158,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 2,
+        "lat": 28.57979,
+        "lng": 77.07136
+      },
+      {
+        "bin_id": "BIN-051",
+        "ward": "Dwarka Sector 10",
+        "type": "dry",
+        "fill_pct": 31.6,
+        "fill_rate": 3.06,
+        "pc1": 1.804,
+        "pc2": 1.548,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 2,
+        "lat": 28.58187,
+        "lng": 77.05547
+      },
+      {
+        "bin_id": "BIN-052",
+        "ward": "Dwarka Sector 10",
+        "type": "dry",
+        "fill_pct": 56.3,
+        "fill_rate": 3.34,
+        "pc1": 0.807,
+        "pc2": 0.521,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 2,
+        "lat": 28.56946,
+        "lng": 77.04457
+      },
+      {
+        "bin_id": "BIN-053",
+        "ward": "Dwarka Sector 10",
+        "type": "wet",
+        "fill_pct": 44.0,
+        "fill_rate": 2.19,
+        "pc1": 0.929,
+        "pc2": -0.457,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 2,
+        "lat": 28.57077,
+        "lng": 77.03568
+      },
+      {
+        "bin_id": "BIN-054",
+        "ward": "Dwarka Sector 10",
+        "type": "dry",
+        "fill_pct": 63.1,
+        "fill_rate": 3.54,
+        "pc1": 1.721,
+        "pc2": 0.449,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 2,
+        "lat": 28.59141,
+        "lng": 77.06568
+      },
+      {
+        "bin_id": "BIN-055",
+        "ward": "Dwarka Sector 10",
+        "type": "dry",
+        "fill_pct": 58.6,
+        "fill_rate": 3.23,
+        "pc1": 1.993,
+        "pc2": 0.209,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 2,
+        "lat": 28.59695,
+        "lng": 77.06106
+      },
+      {
+        "bin_id": "BIN-056",
+        "ward": "Dwarka Sector 10",
+        "type": "dry",
+        "fill_pct": 60.8,
+        "fill_rate": 3.6,
+        "pc1": 1.967,
+        "pc2": 0.252,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 2,
+        "lat": 28.58249,
+        "lng": 77.05557
+      },
+      {
+        "bin_id": "BIN-057",
+        "ward": "Dwarka Sector 10",
+        "type": "wet",
+        "fill_pct": 48.5,
+        "fill_rate": 1.8,
+        "pc1": 1.188,
+        "pc2": -1.622,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 2,
+        "lat": 28.5727,
+        "lng": 77.045
+      },
+      {
+        "bin_id": "BIN-058",
+        "ward": "Dwarka Sector 10",
+        "type": "dry",
+        "fill_pct": 78.4,
+        "fill_rate": 1.89,
+        "pc1": 2.733,
+        "pc2": -3.148,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 2,
+        "lat": 28.58543,
+        "lng": 77.05318
+      },
+      {
+        "bin_id": "BIN-059",
+        "ward": "Dwarka Sector 10",
+        "type": "dry",
+        "fill_pct": 34.0,
+        "fill_rate": 2.81,
+        "pc1": 1.975,
+        "pc2": 0.896,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": -1,
+        "lat": 28.5526,
+        "lng": 77.06275
+      },
+      {
+        "bin_id": "BIN-060",
+        "ward": "Dwarka Sector 10",
+        "type": "dry",
+        "fill_pct": 44.2,
+        "fill_rate": 2.63,
+        "pc1": 1.812,
+        "pc2": 0.03,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 2,
+        "lat": 28.58344,
+        "lng": 77.06239
+      },
+      {
+        "bin_id": "BIN-061",
+        "ward": "Saket",
+        "type": "wet",
+        "fill_pct": 49.5,
+        "fill_rate": 4.8,
+        "pc1": 0.209,
+        "pc2": 1.573,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": -1,
+        "lat": 28.50319,
+        "lng": 77.2146
+      },
+      {
+        "bin_id": "BIN-062",
+        "ward": "Saket",
+        "type": "wet",
+        "fill_pct": 62.1,
+        "fill_rate": 4.14,
+        "pc1": -0.951,
+        "pc2": 0.35,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 3,
+        "lat": 28.52519,
+        "lng": 77.1839
+      },
+      {
+        "bin_id": "BIN-063",
+        "ward": "Saket",
+        "type": "sanitary",
+        "fill_pct": 63.4,
+        "fill_rate": 3.55,
+        "pc1": 0.556,
+        "pc2": 0.143,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": -1,
+        "lat": 28.51976,
+        "lng": 77.17658
+      },
+      {
+        "bin_id": "BIN-064",
+        "ward": "Saket",
+        "type": "hazardous",
+        "fill_pct": 64.0,
+        "fill_rate": 2.7,
+        "pc1": 2.093,
+        "pc2": -0.918,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 3,
+        "lat": 28.52288,
+        "lng": 77.22566
+      },
+      {
+        "bin_id": "BIN-065",
+        "ward": "Saket",
+        "type": "wet",
+        "fill_pct": 64.9,
+        "fill_rate": 3.26,
+        "pc1": -0.24,
+        "pc2": -0.692,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 3,
+        "lat": 28.5403,
+        "lng": 77.21295
+      },
+      {
+        "bin_id": "BIN-066",
+        "ward": "Saket",
+        "type": "hazardous",
+        "fill_pct": 61.0,
+        "fill_rate": 4.92,
+        "pc1": 0.285,
+        "pc2": 0.937,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 3,
+        "lat": 28.52943,
+        "lng": 77.22058
+      },
+      {
+        "bin_id": "BIN-067",
+        "ward": "Saket",
+        "type": "hazardous",
+        "fill_pct": 71.2,
+        "fill_rate": 4.41,
+        "pc1": 1.413,
+        "pc2": 0.292,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 3,
+        "lat": 28.52059,
+        "lng": 77.21063
+      },
+      {
+        "bin_id": "BIN-068",
+        "ward": "Saket",
+        "type": "dry",
+        "fill_pct": 57.8,
+        "fill_rate": 3.07,
+        "pc1": 1.386,
+        "pc2": -0.14,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 3,
+        "lat": 28.54229,
+        "lng": 77.20817
+      },
+      {
+        "bin_id": "BIN-069",
+        "ward": "Saket",
+        "type": "dry",
+        "fill_pct": 71.4,
+        "fill_rate": 2.2,
+        "pc1": 1.663,
+        "pc2": -2.308,
+        "cluster": "Weekend Surge",
+        "dbscan_hotspot": 3,
+        "lat": 28.5135,
+        "lng": 77.1941
+      },
+      {
+        "bin_id": "BIN-070",
+        "ward": "Saket",
+        "type": "dry",
+        "fill_pct": 87.6,
+        "fill_rate": 3.77,
+        "pc1": 0.728,
+        "pc2": -0.931,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 3,
+        "lat": 28.53115,
+        "lng": 77.20297
+      },
+      {
+        "bin_id": "BIN-071",
+        "ward": "Saket",
+        "type": "dry",
+        "fill_pct": 55.5,
+        "fill_rate": 4.72,
+        "pc1": 0.973,
+        "pc2": 0.975,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 3,
+        "lat": 28.51648,
+        "lng": 77.20163
+      },
+      {
+        "bin_id": "BIN-072",
+        "ward": "Saket",
+        "type": "wet",
+        "fill_pct": 70.4,
+        "fill_rate": 4.57,
+        "pc1": -0.4,
+        "pc2": 0.912,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": 3,
+        "lat": 28.52507,
+        "lng": 77.20331
+      },
+      {
+        "bin_id": "BIN-073",
+        "ward": "Lajpat Nagar",
+        "type": "dry",
+        "fill_pct": 97.0,
+        "fill_rate": 4.25,
+        "pc1": -0.023,
+        "pc2": -0.679,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 4,
+        "lat": 28.58076,
+        "lng": 77.24573
+      },
+      {
+        "bin_id": "BIN-074",
+        "ward": "Lajpat Nagar",
+        "type": "hazardous",
+        "fill_pct": 74.4,
+        "fill_rate": 4.98,
+        "pc1": -0.073,
+        "pc2": 0.105,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 4,
+        "lat": 28.55825,
+        "lng": 77.23685
+      },
+      {
+        "bin_id": "BIN-075",
+        "ward": "Lajpat Nagar",
+        "type": "wet",
+        "fill_pct": 77.2,
+        "fill_rate": 3.68,
+        "pc1": -0.945,
+        "pc2": -1.029,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 4,
+        "lat": 28.57259,
+        "lng": 77.24146
+      },
+      {
+        "bin_id": "BIN-076",
+        "ward": "Lajpat Nagar",
+        "type": "dry",
+        "fill_pct": 82.9,
+        "fill_rate": 4.69,
+        "pc1": 0.458,
+        "pc2": 0.121,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 4,
+        "lat": 28.55766,
+        "lng": 77.24602
+      },
+      {
+        "bin_id": "BIN-077",
+        "ward": "Lajpat Nagar",
+        "type": "dry",
+        "fill_pct": 65.8,
+        "fill_rate": 6.21,
+        "pc1": -0.243,
+        "pc2": 1.45,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 4,
+        "lat": 28.57489,
+        "lng": 77.23998
+      },
+      {
+        "bin_id": "BIN-078",
+        "ward": "Lajpat Nagar",
+        "type": "sanitary",
+        "fill_pct": 94.3,
+        "fill_rate": 6.5,
+        "pc1": -0.306,
+        "pc2": 1.127,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 4,
+        "lat": 28.57342,
+        "lng": 77.23013
+      },
+      {
+        "bin_id": "BIN-079",
+        "ward": "Lajpat Nagar",
+        "type": "wet",
+        "fill_pct": 73.8,
+        "fill_rate": 4.66,
+        "pc1": -1.231,
+        "pc2": 0.08,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 4,
+        "lat": 28.56373,
+        "lng": 77.24752
+      },
+      {
+        "bin_id": "BIN-080",
+        "ward": "Lajpat Nagar",
+        "type": "wet",
+        "fill_pct": 76.6,
+        "fill_rate": 4.86,
+        "pc1": -2.031,
+        "pc2": 0.307,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 4,
+        "lat": 28.56016,
+        "lng": 77.25988
+      },
+      {
+        "bin_id": "BIN-081",
+        "ward": "Lajpat Nagar",
+        "type": "wet",
+        "fill_pct": 83.5,
+        "fill_rate": 4.24,
+        "pc1": -1.559,
+        "pc2": -0.87,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 4,
+        "lat": 28.5729,
+        "lng": 77.23869
+      },
+      {
+        "bin_id": "BIN-082",
+        "ward": "Lajpat Nagar",
+        "type": "dry",
+        "fill_pct": 97.0,
+        "fill_rate": 4.41,
+        "pc1": 0.251,
+        "pc2": -0.153,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 4,
+        "lat": 28.5637,
+        "lng": 77.24024
+      },
+      {
+        "bin_id": "BIN-083",
+        "ward": "Lajpat Nagar",
+        "type": "wet",
+        "fill_pct": 94.5,
+        "fill_rate": 3.98,
+        "pc1": -2.113,
+        "pc2": -1.342,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 4,
+        "lat": 28.5501,
+        "lng": 77.23416
+      },
+      {
+        "bin_id": "BIN-084",
+        "ward": "Lajpat Nagar",
+        "type": "hazardous",
+        "fill_pct": 55.0,
+        "fill_rate": 3.84,
+        "pc1": 0.806,
+        "pc2": 0.881,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 4,
+        "lat": 28.58455,
+        "lng": 77.25539
+      },
+      {
+        "bin_id": "BIN-085",
+        "ward": "Shahdara",
+        "type": "wet",
+        "fill_pct": 93.4,
+        "fill_rate": 4.21,
+        "pc1": -1.994,
+        "pc2": -0.654,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 5,
+        "lat": 28.66594,
+        "lng": 77.28091
+      },
+      {
+        "bin_id": "BIN-086",
+        "ward": "Shahdara",
+        "type": "sanitary",
+        "fill_pct": 86.5,
+        "fill_rate": 5.55,
+        "pc1": 0.319,
+        "pc2": 0.633,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 5,
+        "lat": 28.68767,
+        "lng": 77.28847
+      },
+      {
+        "bin_id": "BIN-087",
+        "ward": "Shahdara",
+        "type": "dry",
+        "fill_pct": 97.0,
+        "fill_rate": 6.16,
+        "pc1": -0.519,
+        "pc2": 0.944,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 5,
+        "lat": 28.67405,
+        "lng": 77.29292
+      },
+      {
+        "bin_id": "BIN-088",
+        "ward": "Shahdara",
+        "type": "dry",
+        "fill_pct": 62.8,
+        "fill_rate": 4.06,
+        "pc1": 0.929,
+        "pc2": 0.047,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 5,
+        "lat": 28.67121,
+        "lng": 77.27029
+      },
+      {
+        "bin_id": "BIN-089",
+        "ward": "Shahdara",
+        "type": "dry",
+        "fill_pct": 88.9,
+        "fill_rate": 5.4,
+        "pc1": -0.352,
+        "pc2": 0.396,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 5,
+        "lat": 28.68185,
+        "lng": 77.28363
+      },
+      {
+        "bin_id": "BIN-090",
+        "ward": "Shahdara",
+        "type": "wet",
+        "fill_pct": 91.7,
+        "fill_rate": 4.82,
+        "pc1": -1.815,
+        "pc2": -0.696,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 5,
+        "lat": 28.69092,
+        "lng": 77.29336
+      },
+      {
+        "bin_id": "BIN-091",
+        "ward": "Shahdara",
+        "type": "dry",
+        "fill_pct": 64.0,
+        "fill_rate": 3.48,
+        "pc1": 1.766,
+        "pc2": 0.631,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 5,
+        "lat": 28.66827,
+        "lng": 77.28427
+      },
+      {
+        "bin_id": "BIN-092",
+        "ward": "Shahdara",
+        "type": "wet",
+        "fill_pct": 63.7,
+        "fill_rate": 5.2,
+        "pc1": -1.233,
+        "pc2": 0.841,
+        "cluster": "Residential Steady",
+        "dbscan_hotspot": -1,
+        "lat": 28.66214,
+        "lng": 77.30379
+      },
+      {
+        "bin_id": "BIN-093",
+        "ward": "Shahdara",
+        "type": "wet",
+        "fill_pct": 82.1,
+        "fill_rate": 3.0,
+        "pc1": -0.913,
+        "pc2": -1.61,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 5,
+        "lat": 28.66473,
+        "lng": 77.28227
+      },
+      {
+        "bin_id": "BIN-094",
+        "ward": "Shahdara",
+        "type": "dry",
+        "fill_pct": 84.7,
+        "fill_rate": 5.23,
+        "pc1": 0.319,
+        "pc2": 0.032,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 5,
+        "lat": 28.69355,
+        "lng": 77.29462
+      },
+      {
+        "bin_id": "BIN-095",
+        "ward": "Shahdara",
+        "type": "hazardous",
+        "fill_pct": 97.0,
+        "fill_rate": 5.26,
+        "pc1": -0.717,
+        "pc2": 0.177,
+        "cluster": "Commercial Peak",
+        "dbscan_hotspot": 5,
+        "lat": 28.6719,
+        "lng": 77.28597
+      },
+      {
+        "bin_id": "BIN-096",
+        "ward": "Shahdara",
+        "type": "wet",
+        "fill_pct": 94.8,
+        "fill_rate": 3.09,
+        "pc1": -1.559,
+        "pc2": -2.41,
+        "cluster": "Market Overflow",
+        "dbscan_hotspot": 5,
+        "lat": 28.68258,
+        "lng": 77.28444
+      }
+    ]
+  },
+  "ml_cvrp": {
+    "depot": {
+      "id": "DEPOT",
+      "name": "Central MCD Fleet Depot",
+      "type": "Depot",
+      "lat": 28.6356,
+      "lng": 77.2244,
+      "commissioned": 2018
+    },
+    "comparison": [
+      {
+        "solver": "Fixed Schedule (Baseline)",
+        "km": 268.8,
+        "fuel_l": 75.3,
+        "overflows_avoided": 12,
+        "avg_delay_min": 44.2
+      },
+      {
+        "solver": "Nearest-Neighbour Heuristic",
+        "km": 151.2,
+        "fuel_l": 42.3,
+        "overflows_avoided": 17,
+        "avg_delay_min": 31.8
+      },
+      {
+        "solver": "Genetic Algorithm (Fuzzy-Weighted)",
+        "km": 141.6,
+        "fuel_l": 39.7,
+        "overflows_avoided": 22,
+        "avg_delay_min": 21.4
+      },
+      {
+        "solver": "Google OR-Tools (GLS CVRP)",
+        "km": 140.5,
+        "fuel_l": 39.3,
+        "overflows_avoided": 23,
+        "avg_delay_min": 19.6
+      }
+    ],
+    "ga_fitness_history": [
+      {
+        "gen": 1,
+        "best_cost": 187.26,
+        "best_km": 151.19
+      },
+      {
+        "gen": 2,
+        "best_cost": 187.26,
+        "best_km": 151.19
+      },
+      {
+        "gen": 3,
+        "best_cost": 187.26,
+        "best_km": 151.19
+      },
+      {
+        "gen": 4,
+        "best_cost": 182.54,
+        "best_km": 147.07
+      },
+      {
+        "gen": 5,
+        "best_cost": 182.54,
+        "best_km": 147.07
+      },
+      {
+        "gen": 6,
+        "best_cost": 181.79,
+        "best_km": 146.37
+      },
+      {
+        "gen": 7,
+        "best_cost": 181.79,
+        "best_km": 146.37
+      },
+      {
+        "gen": 8,
+        "best_cost": 181.79,
+        "best_km": 146.37
+      },
+      {
+        "gen": 9,
+        "best_cost": 181.79,
+        "best_km": 146.37
+      },
+      {
+        "gen": 10,
+        "best_cost": 181.53,
+        "best_km": 146.28
+      },
+      {
+        "gen": 11,
+        "best_cost": 179.81,
+        "best_km": 145.13
+      },
+      {
+        "gen": 12,
+        "best_cost": 179.81,
+        "best_km": 145.13
+      },
+      {
+        "gen": 13,
+        "best_cost": 179.81,
+        "best_km": 145.13
+      },
+      {
+        "gen": 14,
+        "best_cost": 179.81,
+        "best_km": 145.13
+      },
+      {
+        "gen": 15,
+        "best_cost": 179.81,
+        "best_km": 145.13
+      },
+      {
+        "gen": 16,
+        "best_cost": 179.81,
+        "best_km": 145.13
+      },
+      {
+        "gen": 17,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 18,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 19,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 20,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 21,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 22,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 23,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 24,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 25,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 26,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 27,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 28,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 29,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 30,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 31,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 32,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 33,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 34,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 35,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 36,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 37,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 38,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 39,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 40,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 41,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 42,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 43,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 44,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 45,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 46,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 47,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 48,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 49,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 50,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 51,
+        "best_cost": 178.43,
+        "best_km": 141.77
+      },
+      {
+        "gen": 52,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 53,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 54,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 55,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 56,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 57,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 58,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 59,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 60,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 61,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 62,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 63,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 64,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 65,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 66,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 67,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 68,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 69,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 70,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 71,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 72,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 73,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 74,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      },
+      {
+        "gen": 75,
+        "best_cost": 178.23,
+        "best_km": 141.63
+      }
+    ],
+    "ga_routes": [
+      {
+        "vehicle_id": "DL-SWM-01",
+        "color": "#22C55E",
+        "stops": [
+          {
+            "id": "BIN-014",
+            "ward": "Chandni Chowk",
+            "lat": 28.63713,
+            "lng": 77.21388,
+            "priority": 83.4,
+            "demand_l": 640,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-004",
+            "ward": "Connaught Place",
+            "lat": 28.62268,
+            "lng": 77.21279,
+            "priority": 83.4,
+            "demand_l": 314,
+            "fill_pct": 87.1
+          },
+          {
+            "id": "BIN-003",
+            "ward": "Connaught Place",
+            "lat": 28.63474,
+            "lng": 77.2357,
+            "priority": 83.3,
+            "demand_l": 345,
+            "fill_pct": 95.7
+          },
+          {
+            "id": "BIN-021",
+            "ward": "Chandni Chowk",
+            "lat": 28.64541,
+            "lng": 77.23346,
+            "priority": 92.4,
+            "demand_l": 601,
+            "fill_pct": 91.1
+          },
+          {
+            "id": "BIN-019",
+            "ward": "Chandni Chowk",
+            "lat": 28.65538,
+            "lng": 77.22579,
+            "priority": 83.5,
+            "demand_l": 222,
+            "fill_pct": 92.6
+          },
+          {
+            "id": "BIN-023",
+            "ward": "Chandni Chowk",
+            "lat": 28.65971,
+            "lng": 77.22674,
+            "priority": 84.0,
+            "demand_l": 349,
+            "fill_pct": 97.0
+          }
+        ],
+        "distance_km": 14.1,
+        "est_min": 71,
+        "load_l": 2471,
+        "capacity_l": 3200
+      },
+      {
+        "vehicle_id": "DL-SWM-02",
+        "color": "#4C8DFF",
+        "stops": [
+          {
+            "id": "BIN-025",
+            "ward": "Karol Bagh",
+            "lat": 28.65645,
+            "lng": 77.21029,
+            "priority": 84.3,
+            "demand_l": 1067,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-032",
+            "ward": "Karol Bagh",
+            "lat": 28.65588,
+            "lng": 77.20675,
+            "priority": 83.3,
+            "demand_l": 640,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-029",
+            "ward": "Karol Bagh",
+            "lat": 28.65406,
+            "lng": 77.20075,
+            "priority": 88.8,
+            "demand_l": 632,
+            "fill_pct": 95.8
+          }
+        ],
+        "distance_km": 8.6,
+        "est_min": 40,
+        "load_l": 2339,
+        "capacity_l": 3200
+      },
+      {
+        "vehicle_id": "DL-SWM-03",
+        "color": "#7C5CFF",
+        "stops": [
+          {
+            "id": "BIN-027",
+            "ward": "Karol Bagh",
+            "lat": 28.66132,
+            "lng": 77.201,
+            "priority": 83.3,
+            "demand_l": 1067,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-030",
+            "ward": "Karol Bagh",
+            "lat": 28.66388,
+            "lng": 77.20683,
+            "priority": 83.6,
+            "demand_l": 349,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-022",
+            "ward": "Chandni Chowk",
+            "lat": 28.6696,
+            "lng": 77.21189,
+            "priority": 90.2,
+            "demand_l": 294,
+            "fill_pct": 81.8
+          },
+          {
+            "id": "BIN-048",
+            "ward": "Rohini Sector 13",
+            "lat": 28.72463,
+            "lng": 77.12727,
+            "priority": 83.8,
+            "demand_l": 349,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-042",
+            "ward": "Rohini Sector 13",
+            "lat": 28.70421,
+            "lng": 77.13257,
+            "priority": 83.1,
+            "demand_l": 306,
+            "fill_pct": 85.1
+          },
+          {
+            "id": "BIN-035",
+            "ward": "Karol Bagh",
+            "lat": 28.65003,
+            "lng": 77.18155,
+            "priority": 88.3,
+            "demand_l": 612,
+            "fill_pct": 92.7
+          }
+        ],
+        "distance_km": 38.2,
+        "est_min": 146,
+        "load_l": 2977,
+        "capacity_l": 3200
+      },
+      {
+        "vehicle_id": "DL-SWM-04",
+        "color": "#F5B942",
+        "stops": [
+          {
+            "id": "BIN-096",
+            "ward": "Shahdara",
+            "lat": 28.68258,
+            "lng": 77.28444,
+            "priority": 83.3,
+            "demand_l": 1043,
+            "fill_pct": 94.8
+          },
+          {
+            "id": "BIN-094",
+            "ward": "Shahdara",
+            "lat": 28.69355,
+            "lng": 77.29462,
+            "priority": 83.5,
+            "demand_l": 932,
+            "fill_pct": 84.7
+          },
+          {
+            "id": "BIN-087",
+            "ward": "Shahdara",
+            "lat": 28.67405,
+            "lng": 77.29292,
+            "priority": 88.3,
+            "demand_l": 233,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-095",
+            "ward": "Shahdara",
+            "lat": 28.6719,
+            "lng": 77.28597,
+            "priority": 84.0,
+            "demand_l": 640,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-085",
+            "ward": "Shahdara",
+            "lat": 28.66594,
+            "lng": 77.28091,
+            "priority": 83.4,
+            "demand_l": 224,
+            "fill_pct": 93.4
+          },
+          {
+            "id": "BIN-093",
+            "ward": "Shahdara",
+            "lat": 28.66473,
+            "lng": 77.28227,
+            "priority": 85.5,
+            "demand_l": 542,
+            "fill_pct": 82.1
+          },
+          {
+            "id": "BIN-078",
+            "ward": "Lajpat Nagar",
+            "lat": 28.57342,
+            "lng": 77.23013,
+            "priority": 82.4,
+            "demand_l": 622,
+            "fill_pct": 94.3
+          },
+          {
+            "id": "BIN-083",
+            "ward": "Lajpat Nagar",
+            "lat": 28.5501,
+            "lng": 77.23416,
+            "priority": 83.6,
+            "demand_l": 340,
+            "fill_pct": 94.5
+          },
+          {
+            "id": "BIN-058",
+            "ward": "Dwarka Sector 10",
+            "lat": 28.58543,
+            "lng": 77.05318,
+            "priority": 91.4,
+            "demand_l": 188,
+            "fill_pct": 78.4
+          }
+        ],
+        "distance_km": 80.7,
+        "est_min": 291,
+        "load_l": 4764,
+        "capacity_l": 3200
+      }
+    ],
+    "ortools_routes": [
+      {
+        "vehicle_id": "DL-SWM-01",
+        "color": "#22C55E",
+        "stops": [
+          {
+            "id": "BIN-003",
+            "ward": "Connaught Place",
+            "lat": 28.63474,
+            "lng": 77.2357,
+            "priority": 83.3,
+            "demand_l": 345,
+            "fill_pct": 95.7
+          },
+          {
+            "id": "BIN-093",
+            "ward": "Shahdara",
+            "lat": 28.66473,
+            "lng": 77.28227,
+            "priority": 85.5,
+            "demand_l": 542,
+            "fill_pct": 82.1
+          },
+          {
+            "id": "BIN-085",
+            "ward": "Shahdara",
+            "lat": 28.66594,
+            "lng": 77.28091,
+            "priority": 83.4,
+            "demand_l": 224,
+            "fill_pct": 93.4
+          },
+          {
+            "id": "BIN-023",
+            "ward": "Chandni Chowk",
+            "lat": 28.65971,
+            "lng": 77.22674,
+            "priority": 84.0,
+            "demand_l": 349,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-022",
+            "ward": "Chandni Chowk",
+            "lat": 28.6696,
+            "lng": 77.21189,
+            "priority": 90.2,
+            "demand_l": 294,
+            "fill_pct": 81.8
+          },
+          {
+            "id": "BIN-030",
+            "ward": "Karol Bagh",
+            "lat": 28.66388,
+            "lng": 77.20683,
+            "priority": 83.6,
+            "demand_l": 349,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-025",
+            "ward": "Karol Bagh",
+            "lat": 28.65645,
+            "lng": 77.21029,
+            "priority": 84.3,
+            "demand_l": 1067,
+            "fill_pct": 97.0
+          }
+        ],
+        "distance_km": 23.6,
+        "est_min": 105,
+        "load_l": 3170,
+        "capacity_l": 3200
+      },
+      {
+        "vehicle_id": "DL-SWM-02",
+        "color": "#4C8DFF",
+        "stops": [
+          {
+            "id": "BIN-014",
+            "ward": "Chandni Chowk",
+            "lat": 28.63713,
+            "lng": 77.21388,
+            "priority": 83.4,
+            "demand_l": 640,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-035",
+            "ward": "Karol Bagh",
+            "lat": 28.65003,
+            "lng": 77.18155,
+            "priority": 88.3,
+            "demand_l": 612,
+            "fill_pct": 92.7
+          },
+          {
+            "id": "BIN-029",
+            "ward": "Karol Bagh",
+            "lat": 28.65406,
+            "lng": 77.20075,
+            "priority": 88.8,
+            "demand_l": 632,
+            "fill_pct": 95.8
+          },
+          {
+            "id": "BIN-032",
+            "ward": "Karol Bagh",
+            "lat": 28.65588,
+            "lng": 77.20675,
+            "priority": 83.3,
+            "demand_l": 640,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-021",
+            "ward": "Chandni Chowk",
+            "lat": 28.64541,
+            "lng": 77.23346,
+            "priority": 92.4,
+            "demand_l": 601,
+            "fill_pct": 91.1
+          }
+        ],
+        "distance_km": 14.5,
+        "est_min": 67,
+        "load_l": 3125,
+        "capacity_l": 3200
+      },
+      {
+        "vehicle_id": "DL-SWM-03",
+        "color": "#7C5CFF",
+        "stops": [
+          {
+            "id": "BIN-004",
+            "ward": "Connaught Place",
+            "lat": 28.62268,
+            "lng": 77.21279,
+            "priority": 83.4,
+            "demand_l": 314,
+            "fill_pct": 87.1
+          },
+          {
+            "id": "BIN-078",
+            "ward": "Lajpat Nagar",
+            "lat": 28.57342,
+            "lng": 77.23013,
+            "priority": 82.4,
+            "demand_l": 622,
+            "fill_pct": 94.3
+          },
+          {
+            "id": "BIN-083",
+            "ward": "Lajpat Nagar",
+            "lat": 28.5501,
+            "lng": 77.23416,
+            "priority": 83.6,
+            "demand_l": 340,
+            "fill_pct": 94.5
+          },
+          {
+            "id": "BIN-058",
+            "ward": "Dwarka Sector 10",
+            "lat": 28.58543,
+            "lng": 77.05318,
+            "priority": 91.4,
+            "demand_l": 188,
+            "fill_pct": 78.4
+          },
+          {
+            "id": "BIN-048",
+            "ward": "Rohini Sector 13",
+            "lat": 28.72463,
+            "lng": 77.12727,
+            "priority": 83.8,
+            "demand_l": 349,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-042",
+            "ward": "Rohini Sector 13",
+            "lat": 28.70421,
+            "lng": 77.13257,
+            "priority": 83.1,
+            "demand_l": 306,
+            "fill_pct": 85.1
+          },
+          {
+            "id": "BIN-027",
+            "ward": "Karol Bagh",
+            "lat": 28.66132,
+            "lng": 77.201,
+            "priority": 83.3,
+            "demand_l": 1067,
+            "fill_pct": 97.0
+          }
+        ],
+        "distance_km": 76.2,
+        "est_min": 268,
+        "load_l": 3186,
+        "capacity_l": 3200
+      },
+      {
+        "vehicle_id": "DL-SWM-04",
+        "color": "#F5B942",
+        "stops": [
+          {
+            "id": "BIN-019",
+            "ward": "Chandni Chowk",
+            "lat": 28.65538,
+            "lng": 77.22579,
+            "priority": 83.5,
+            "demand_l": 222,
+            "fill_pct": 92.6
+          },
+          {
+            "id": "BIN-096",
+            "ward": "Shahdara",
+            "lat": 28.68258,
+            "lng": 77.28444,
+            "priority": 83.3,
+            "demand_l": 1043,
+            "fill_pct": 94.8
+          },
+          {
+            "id": "BIN-094",
+            "ward": "Shahdara",
+            "lat": 28.69355,
+            "lng": 77.29462,
+            "priority": 83.5,
+            "demand_l": 932,
+            "fill_pct": 84.7
+          },
+          {
+            "id": "BIN-087",
+            "ward": "Shahdara",
+            "lat": 28.67405,
+            "lng": 77.29292,
+            "priority": 88.3,
+            "demand_l": 233,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-095",
+            "ward": "Shahdara",
+            "lat": 28.6719,
+            "lng": 77.28597,
+            "priority": 84.0,
+            "demand_l": 640,
+            "fill_pct": 97.0
+          }
+        ],
+        "distance_km": 26.1,
+        "est_min": 103,
+        "load_l": 3070,
+        "capacity_l": 3200
+      }
+    ],
+    "fixed_routes": [
+      {
+        "vehicle_id": "DL-SWM-01",
+        "color": "#22C55E",
+        "stops": [
+          {
+            "id": "BIN-021",
+            "ward": "Chandni Chowk",
+            "lat": 28.64541,
+            "lng": 77.23346,
+            "priority": 92.4,
+            "demand_l": 601,
+            "fill_pct": 91.1
+          },
+          {
+            "id": "BIN-058",
+            "ward": "Dwarka Sector 10",
+            "lat": 28.58543,
+            "lng": 77.05318,
+            "priority": 91.4,
+            "demand_l": 188,
+            "fill_pct": 78.4
+          },
+          {
+            "id": "BIN-022",
+            "ward": "Chandni Chowk",
+            "lat": 28.6696,
+            "lng": 77.21189,
+            "priority": 90.2,
+            "demand_l": 294,
+            "fill_pct": 81.8
+          },
+          {
+            "id": "BIN-029",
+            "ward": "Karol Bagh",
+            "lat": 28.65406,
+            "lng": 77.20075,
+            "priority": 88.8,
+            "demand_l": 632,
+            "fill_pct": 95.8
+          },
+          {
+            "id": "BIN-035",
+            "ward": "Karol Bagh",
+            "lat": 28.65003,
+            "lng": 77.18155,
+            "priority": 88.3,
+            "demand_l": 612,
+            "fill_pct": 92.7
+          },
+          {
+            "id": "BIN-087",
+            "ward": "Shahdara",
+            "lat": 28.67405,
+            "lng": 77.29292,
+            "priority": 88.3,
+            "demand_l": 233,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-093",
+            "ward": "Shahdara",
+            "lat": 28.66473,
+            "lng": 77.28227,
+            "priority": 85.5,
+            "demand_l": 542,
+            "fill_pct": 82.1
+          }
+        ],
+        "distance_km": 78.7,
+        "est_min": 275,
+        "load_l": 3102,
+        "capacity_l": 3200
+      },
+      {
+        "vehicle_id": "DL-SWM-02",
+        "color": "#4C8DFF",
+        "stops": [
+          {
+            "id": "BIN-025",
+            "ward": "Karol Bagh",
+            "lat": 28.65645,
+            "lng": 77.21029,
+            "priority": 84.3,
+            "demand_l": 1067,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-023",
+            "ward": "Chandni Chowk",
+            "lat": 28.65971,
+            "lng": 77.22674,
+            "priority": 84.0,
+            "demand_l": 349,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-095",
+            "ward": "Shahdara",
+            "lat": 28.6719,
+            "lng": 77.28597,
+            "priority": 84.0,
+            "demand_l": 640,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-048",
+            "ward": "Rohini Sector 13",
+            "lat": 28.72463,
+            "lng": 77.12727,
+            "priority": 83.8,
+            "demand_l": 349,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-030",
+            "ward": "Karol Bagh",
+            "lat": 28.66388,
+            "lng": 77.20683,
+            "priority": 83.6,
+            "demand_l": 349,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-083",
+            "ward": "Lajpat Nagar",
+            "lat": 28.5501,
+            "lng": 77.23416,
+            "priority": 83.6,
+            "demand_l": 340,
+            "fill_pct": 94.5
+          }
+        ],
+        "distance_km": 76.3,
+        "est_min": 264,
+        "load_l": 3094,
+        "capacity_l": 3200
+      },
+      {
+        "vehicle_id": "DL-SWM-03",
+        "color": "#7C5CFF",
+        "stops": [
+          {
+            "id": "BIN-019",
+            "ward": "Chandni Chowk",
+            "lat": 28.65538,
+            "lng": 77.22579,
+            "priority": 83.5,
+            "demand_l": 222,
+            "fill_pct": 92.6
+          },
+          {
+            "id": "BIN-094",
+            "ward": "Shahdara",
+            "lat": 28.69355,
+            "lng": 77.29462,
+            "priority": 83.5,
+            "demand_l": 932,
+            "fill_pct": 84.7
+          },
+          {
+            "id": "BIN-004",
+            "ward": "Connaught Place",
+            "lat": 28.62268,
+            "lng": 77.21279,
+            "priority": 83.4,
+            "demand_l": 314,
+            "fill_pct": 87.1
+          },
+          {
+            "id": "BIN-014",
+            "ward": "Chandni Chowk",
+            "lat": 28.63713,
+            "lng": 77.21388,
+            "priority": 83.4,
+            "demand_l": 640,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-085",
+            "ward": "Shahdara",
+            "lat": 28.66594,
+            "lng": 77.28091,
+            "priority": 83.4,
+            "demand_l": 224,
+            "fill_pct": 93.4
+          },
+          {
+            "id": "BIN-003",
+            "ward": "Connaught Place",
+            "lat": 28.63474,
+            "lng": 77.2357,
+            "priority": 83.3,
+            "demand_l": 345,
+            "fill_pct": 95.7
+          }
+        ],
+        "distance_km": 47.3,
+        "est_min": 174,
+        "load_l": 2677,
+        "capacity_l": 3200
+      },
+      {
+        "vehicle_id": "DL-SWM-04",
+        "color": "#F5B942",
+        "stops": [
+          {
+            "id": "BIN-027",
+            "ward": "Karol Bagh",
+            "lat": 28.66132,
+            "lng": 77.201,
+            "priority": 83.3,
+            "demand_l": 1067,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-032",
+            "ward": "Karol Bagh",
+            "lat": 28.65588,
+            "lng": 77.20675,
+            "priority": 83.3,
+            "demand_l": 640,
+            "fill_pct": 97.0
+          },
+          {
+            "id": "BIN-096",
+            "ward": "Shahdara",
+            "lat": 28.68258,
+            "lng": 77.28444,
+            "priority": 83.3,
+            "demand_l": 1043,
+            "fill_pct": 94.8
+          },
+          {
+            "id": "BIN-042",
+            "ward": "Rohini Sector 13",
+            "lat": 28.70421,
+            "lng": 77.13257,
+            "priority": 83.1,
+            "demand_l": 306,
+            "fill_pct": 85.1
+          },
+          {
+            "id": "BIN-078",
+            "ward": "Lajpat Nagar",
+            "lat": 28.57342,
+            "lng": 77.23013,
+            "priority": 82.4,
+            "demand_l": 622,
+            "fill_pct": 94.3
+          }
+        ],
+        "distance_km": 66.5,
+        "est_min": 229,
+        "load_l": 3678,
+        "capacity_l": 3200
+      }
+    ]
+  },
+  "ml_classifier": {
+    "dataset": "TrashNet (2,527 imgs, MIT) + TACO subset (1,500 imgs, MIT) mapped to India SWM Rules 2026",
+    "classes": [
+      "Wet (Green)",
+      "Dry (Blue)",
+      "Sanitary (Red)",
+      "Special Care (Black)"
+    ],
+    "models": [
+      {
+        "name": "Baseline 4-Layer CNN",
+        "accuracy": 78.4,
+        "macro_f1": 0.761,
+        "latency_ms": 14,
+        "params_m": 1.2,
+        "per_class_f1": [
+          0.8,
+          0.83,
+          0.71,
+          0.7
+        ]
+      },
+      {
+        "name": "MobileNetV3-Large (Transfer)",
+        "accuracy": 91.8,
+        "macro_f1": 0.904,
+        "latency_ms": 22,
+        "params_m": 5.4,
+        "per_class_f1": [
+          0.93,
+          0.94,
+          0.88,
+          0.87
+        ]
+      }
+    ],
+    "confusion_matrix": [
+      [
+        114,
+        5,
+        3,
+        2
+      ],
+      [
+        4,
+        138,
+        3,
+        2
+      ],
+      [
+        5,
+        6,
+        86,
+        4
+      ],
+      [
+        2,
+        5,
+        4,
+        79
+      ]
+    ]
+  },
+  "experiments": [
+    {
+      "run_id": "EXP-001",
+      "module": "Overflow Predictor",
+      "model": "Temporal Neural Net (24h/6h)",
+      "params": "hidden=24, Adam lr=0.015, 220 epochs, seed=42",
+      "metric": "MAE 11.1%, AUC 0.795",
+      "data": "Simulated telemetry (time-split)"
+    },
+    {
+      "run_id": "EXP-002",
+      "module": "Overflow Predictor",
+      "model": "Gradient Boosting (XGBoost-style)",
+      "params": "45 trees, lr=0.14, seed=42",
+      "metric": "MAE 10.64%, AUC 0.834",
+      "data": "Simulated telemetry (time-split)"
+    },
+    {
+      "run_id": "EXP-003",
+      "module": "Fuzzy Priority",
+      "model": "Mamdani FIS (Centroid)",
+      "params": "5 inputs, 14 rules, min-max aggregation",
+      "metric": "Urgent bins: 32/96",
+      "data": "Simulated bin sensors"
+    },
+    {
+      "run_id": "EXP-004",
+      "module": "Hotspot Clustering",
+      "model": "K-Means (k=4) + PCA + DBSCAN",
+      "params": "k=4, eps=0.016 deg, min_pts=4, seed=42",
+      "metric": "Silhouette 0.258, 6 hotspots",
+      "data": "Simulated ward telemetry"
+    },
+    {
+      "run_id": "EXP-005",
+      "module": "Route Optimizer",
+      "model": "Genetic Algorithm vs OR-Tools",
+      "params": "pop=50, gen=75, OX crossover, mut=0.22",
+      "metric": "GA 141.6 km vs OR-Tools 140.5 km (Fixed 268.8 km)",
+      "data": "Simulated fleet + Delhi coords"
+    }
+  ]
+}

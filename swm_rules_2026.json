@@ -1,0 +1,129 @@
+{
+  "regulation": "Solid Waste Management (SWM) Rules, 2026 (MoEFCC, India)",
+  "notified_date": "2026-01-28",
+  "replaces": "Solid Waste Management Rules, 2016",
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219676",
+  "cpcb_portal": "http://swmp.cpcb.gov.in/en",
+  "bulk_waste_generator_threshold_kg_day": 100,
+  "streams": [
+    {
+      "id": "wet",
+      "name": "Wet Waste",
+      "bin_color": "Green",
+      "hex": "#7C5CFF",
+      "bin_hex": "#22C55E",
+      "mandate": "Composting or biomethanation mandatory; landfilling prohibited.",
+      "examples": [
+        "Kitchen scraps",
+        "Fruit & vegetable peels",
+        "Cooked food",
+        "Garden leaves"
+      ]
+    },
+    {
+      "id": "dry",
+      "name": "Dry Waste (Recyclable)",
+      "bin_color": "Blue",
+      "hex": "#4C8DFF",
+      "bin_hex": "#3B82F6",
+      "mandate": "Channelled to authorised recyclers or Material Recovery Facilities (MRFs).",
+      "examples": [
+        "Clean plastic bottles",
+        "Cardboard",
+        "Paper",
+        "Glass jars",
+        "Metal cans"
+      ]
+    },
+    {
+      "id": "sanitary",
+      "name": "Sanitary Waste",
+      "bin_color": "Red",
+      "hex": "#A1A1AA",
+      "bin_hex": "#EF4444",
+      "mandate": "Wrap securely in paper/pouch separately; never mix loose with dry waste.",
+      "examples": [
+        "Diapers",
+        "Sanitary napkins",
+        "Bandages",
+        "Used tissues"
+      ]
+    },
+    {
+      "id": "hazardous",
+      "name": "Special Care / Domestic Hazardous",
+      "bin_color": "Black",
+      "hex": "#EF4444",
+      "bin_hex": "#27272A",
+      "mandate": "Segregate in dedicated container for authorised hazardous/e-waste collection.",
+      "examples": [
+        "Dead batteries",
+        "CFL/LED bulbs",
+        "Expired medicines",
+        "Small e-waste cables"
+      ]
+    }
+  ],
+  "dataset_class_mapping": [
+    {
+      "dataset": "TrashNet",
+      "source_class": "cardboard",
+      "swm_stream": "dry",
+      "bin": "Blue Bin"
+    },
+    {
+      "dataset": "TrashNet",
+      "source_class": "glass",
+      "swm_stream": "dry",
+      "bin": "Blue Bin"
+    },
+    {
+      "dataset": "TrashNet",
+      "source_class": "metal",
+      "swm_stream": "dry",
+      "bin": "Blue Bin"
+    },
+    {
+      "dataset": "TrashNet",
+      "source_class": "paper",
+      "swm_stream": "dry",
+      "bin": "Blue Bin"
+    },
+    {
+      "dataset": "TrashNet",
+      "source_class": "plastic",
+      "swm_stream": "dry",
+      "bin": "Blue Bin"
+    },
+    {
+      "dataset": "TrashNet",
+      "source_class": "trash",
+      "swm_stream": "sanitary",
+      "bin": "Red / Residual"
+    },
+    {
+      "dataset": "TACO",
+      "source_class": "Food waste",
+      "swm_stream": "wet",
+      "bin": "Green Bin"
+    },
+    {
+      "dataset": "TACO",
+      "source_class": "Plastic bottle / Can / Carton",
+      "swm_stream": "dry",
+      "bin": "Blue Bin"
+    },
+    {
+      "dataset": "TACO",
+      "source_class": "Battery / Blister pack",
+      "swm_stream": "hazardous",
+      "bin": "Black Bin"
+    },
+    {
+      "dataset": "TACO",
+      "source_class": "Tissue / Diaper / Cigarette",
+      "swm_stream": "sanitary",
+      "bin": "Red Bin"
+    }
+  ]
+}
